@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>雪國晴空・日本親子滑雪手帳 App（2027年1–2月）</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="雪國滑雪手帳" />
+  <meta name="theme-color" content="#EDF6FE" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23CBE4F9'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FFE0C2'/%3E%3Ccircle cx='50' cy='48' r='7' fill='%23E2D4F5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32'%3E%E2%9D%84%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+
+  <!-- WhatsApp / Open Graph 分享預覽卡 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="❄️ 雪國晴空・日本親子滑雪手帳 App（2027年1–2月）" />
+  <meta property="og:description" content="輸入人數、日期、航班同坐車／自駕偏好，即刻度身訂造「飲食・娛樂・交通」每日暖心滑雪手帳！收錄日本本地人私藏泊車食店、2027雪祭煙花、療癒音樂盒同 WhatsApp 長圖匯出。" />
+  <meta property="og:url" content="https://chadchap.github.io/japan-ski-techo-9k3p6w/" />
+  <meta property="og:image" content="https://chadchap.github.io/japan-ski-techo-9k3p6w/og-cover.jpg" />
+  <meta property="og:image:secure_url" content="https://chadchap.github.io/japan-ski-techo-9k3p6w/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="❄️ 雪國晴空・日本親子滑雪手帳 App" />
+  <meta name="twitter:description" content="日式少女手帳 × 柔和草間美學，專為一家大細度身訂造 2027 日本冬季滑雪行程！" />
+  <meta name="twitter:image" content="https://chadchap.github.io/japan-ski-techo-9k3p6w/og-cover.jpg" />
+
+  <!-- 真正日式圓潤粗身字體（Zen Maru Gothic + M PLUS Rounded 1c） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #EAF4FD;
+      color: #3E485E;
+      font-family: "Zen Maru Gothic", "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "PingFang HK", "Microsoft JhengHei", ui-rounded, sans-serif;
+    }
+
+    /* 雪國晴空馬卡龍系：柔雪白手帳紙底＋極輕柔粉藍點陣，絕無深色黑點 */
+    .snow-techo-bg {
+      background-color: #F7FBFF;
+      color: #3E485E;
+      background-image:
+        radial-gradient(rgba(164, 205, 240, 0.34) 1.6px, transparent 1.6px),
+        radial-gradient(rgba(218, 202, 242, 0.28) 1.6px, transparent 1.6px);
+      background-size: 26px 26px;
+      background-position: 0 0, 13px 13px;
+    }
+
+    /* 30% 草間彌生 M+ 柔和化構圖：疏密有致嘅半透明粉彩光暈波點（零黑點！） */
+    .kusama-sky-dots {
+      background-image:
+        radial-gradient(circle at 8% 10%, rgba(196, 224, 249, 0.55) 0 22px, transparent 23px),
+        radial-gradient(circle at 14% 16%, rgba(255, 224, 194, 0.52) 0 10px, transparent 11px),
+        radial-gradient(circle at 91% 12%, rgba(223, 210, 245, 0.58) 0 26px, transparent 27px),
+        radial-gradient(circle at 85% 22%, rgba(249, 213, 229, 0.55) 0 12px, transparent 13px),
+        radial-gradient(circle at 6% 86%, rgba(223, 210, 245, 0.45) 0 18px, transparent 19px),
+        radial-gradient(circle at 93% 88%, rgba(255, 224, 194, 0.52) 0 22px, transparent 23px);
+    }
+
+    /* 柔和南瓜有機圓弧卡片 */
+    .pumpkin-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 2.5px solid #D9E8F7;
+      border-radius: 26px;
+      box-shadow: 0 7px 0 rgba(193, 216, 239, 0.52);
+    }
+    .pumpkin-card-lav {
+      background: rgba(255, 255, 255, 0.93);
+      border: 2.5px solid #E2D7F5;
+      border-radius: 26px;
+      box-shadow: 0 7px 0 rgba(210, 196, 238, 0.45);
+    }
+    .pumpkin-card-peach {
+      background: rgba(255, 253, 250, 0.95);
+      border: 2.5px solid #F7DAC0;
+      border-radius: 26px;
+      box-shadow: 0 7px 0 rgba(242, 206, 174, 0.48);
+    }
+
+    /* 日式少女手帳紙膠帶 */
+    .washi-sky {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(198, 226, 250, 0.78),
+        rgba(198, 226, 250, 0.78) 8px,
+        rgba(240, 248, 255, 0.9) 8px,
+        rgba(240, 248, 255, 0.9) 16px
+      );
+    }
+    .washi-lav {
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(223, 210, 245, 0.78),
+        rgba(223, 210, 245, 0.78) 8px,
+        rgba(248, 244, 255, 0.9) 8px,
+        rgba(248, 244, 255, 0.9) 16px
+      );
+    }
+    .washi-peach {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255, 222, 194, 0.8),
+        rgba(255, 222, 194, 0.8) 8px,
+        rgba(255, 247, 239, 0.92) 8px,
+        rgba(255, 247, 239, 0.92) 16px
+      );
+    }
+
+    /* 手繪大按鈕地圖按鈕懸浮彈跳感 */
+    .map-btn {
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+    }
+    .map-btn:hover {
+      transform: translateY(-4px) scale(1.015);
+    }
+    .map-btn:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    /* 少女日記波浪底線 */
+    .diary-wave {
+      text-decoration: underline;
+      text-decoration-style: wavy;
+      text-decoration-color: #B9A3E3;
+      text-underline-offset: 6px;
+    }
+
+    /* 長輩友善大字體切換 */
+    .elder-mode {
+      font-size: 112%;
+    }
+    .elder-mode .text-xs {
+      font-size: 0.9rem !important;
+      line-height: 1.5 !important;
+    }
+    .elder-mode .text-sm {
+      font-size: 1.05rem !important;
+      line-height: 1.55 !important;
+    }
+
+    /* 音樂盒旋轉動畫 */
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .vinyl-spinning {
+      animation: spinVinyl 9s linear infinite;
+    }
+
+    /* 列印 / 儲存 PDF 專屬樣式 */
+    @media print {
+      body { background: #FFFFFF !important; }
+      .no-print { display: none !important; }
+      .pumpkin-card, .pumpkin-card-lav, .pumpkin-card-peach {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased m-0 p-2 sm:p-4">
+
+  <!-- 主應用程式外殼（雪國晴空馬卡龍手帳本） -->
+  <div id="appShell" class="max-w-5xl mx-auto snow-techo-bg kusama-sky-dots rounded-[32px] border-4 border-[#DCEAF8] shadow-2xl overflow-hidden relative min-h-[720px]">
+
+    <!-- 頂部可愛手帳功能列 -->
+    <header class="no-print sticky top-0 z-30 bg-[#F7FBFF]/92 backdrop-blur-md border-b-2 border-[#DCEAF8] px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+      <button id="brandHomeBtn" class="flex items-center gap-2.5 text-left cursor-pointer group">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#CBE4F9] via-[#E4D8F8] to-[#FFE0C2] border-2 border-white shadow flex items-center justify-center text-lg group-hover:scale-105 transition">
+          ❄️
+        </div>
+        <div>
+          <div class="font-extrabold text-sm sm:text-base text-[#364158] leading-tight">雪國晴空・家族滑雪手帳</div>
+          <div id="headerSubtitle" class="text-xs font-bold text-[#7A88A6]">2027年1–2月日本親子滑雪專屬</div>
+        </div>
+      </button>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button id="navBackMapBtn" class="hidden px-3 py-1.5 rounded-full text-xs font-extrabold bg-[#E6F2FC] text-[#355C85] border-2 border-[#C7E0F6] hover:bg-[#D7EAFA] cursor-pointer">
+          🗺️ 回手繪地圖
+        </button>
+        <button id="editPassportBtn" class="hidden px-3 py-1.5 rounded-full text-xs font-extrabold bg-[#FFF1E4] text-[#8A542B] border-2 border-[#F5D6BA] hover:opacity-90 cursor-pointer">
+          ✈️ 修改護照
+        </button>
+        <button id="elderToggleBtn" class="px-3 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#54617A] border-2 border-[#DCEAF8] hover:bg-[#F0F7FE] cursor-pointer" title="放大字體照顧長輩閱讀">
+          A+ 護眼大字
+        </button>
+        <button id="openExportBtn" class="hidden px-3 py-1.5 rounded-full text-xs font-extrabold bg-[#EDE5FA] text-[#5B4188] border-2 border-[#D7C7F2] hover:opacity-90 cursor-pointer">
+          📸 匯出長圖
+        </button>
+      </div>
+    </header>
+
+    <!-- 主內容區 -->
+    <main class="p-4 sm:p-7 pb-24">
+
+      <!-- =========================================================
+           VIEW 1: 3步旅遊護照填寫卡（先輸入資料 → 自動度身訂造）
+      ========================================================== -->
+      <section id="passportView" class="max-w-3xl mx-auto space-y-5">
+        <!-- 歡迎手帳水彩插畫橫幅 -->
+        <div class="pumpkin-card p-5 sm:p-6 relative overflow-hidden">
+          <div class="washi-lav h-5 w-32 rounded-sm mx-auto -mt-8 mb-3 rotate-[-1.5deg]"></div>
+          <div class="flex flex-col sm:flex-row items-center gap-5">
+            <!-- 水彩手繪雪國封面插畫 -->
+            <div class="shrink-0 w-full sm:w-56">
+              <div class="rounded-3xl overflow-hidden border-4 border-[#E5F0FA] shadow-md bg-white">
+                <img src="./og-cover.jpg" alt="雪國晴空滑雪小熊、柴犬、白兔與粉彩南瓜插畫" class="w-full h-36 sm:h-36 object-cover" />
+              </div>
+            </div>
+            <div class="space-y-2 text-center sm:text-left">
+              <span class="inline-block px-3 py-1 rounded-full bg-[#E6F2FC] text-[#355C85] text-xs font-extrabold">
+                ✈️ STEP BY STEP・專屬雪國旅遊護照
+              </span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold text-[#364158] leading-snug">
+                先填寫一家大細嘅旅程資料，<span class="diary-wave">即刻度身訂造</span>專屬手帳！
+              </h1>
+              <p class="text-xs sm:text-sm text-[#63708A] leading-relaxed">
+                只需 30 秒揀好雪區、坐車／自駕偏好、人數日期同航班，系統就會自動配對 2027 年 1–2 月天氣、限定祭典同日本人本地好評餐廳（含泊車與親子資訊）✨
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 步進度圓點（草間柔和粉彩波點感） -->
+          <div class="flex items-center justify-center gap-2 sm:gap-3 mt-5 pt-4 border-t-2 border-dashed border-[#DFECF8]">
+            <button data-pstep="1" class="pstep-dot flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer">
+              <span>1</span> <span>雪區與交通</span>
+            </button>
+            <span class="w-2 h-2 rounded-full bg-[#D9C9F2]"></span>
+            <button data-pstep="2" class="pstep-dot flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer">
+              <span>2</span> <span>人數與日期</span>
+            </button>
+            <span class="w-2 h-2 rounded-full bg-[#FFD8B8]"></span>
+            <button data-pstep="3" class="pstep-dot flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer">
+              <span>3</span> <span>航班與步調</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 步驟 1：揀雪區 ＋ 首頁坐車或自駕資訊選擇 -->
+        <div id="pstep1" class="pumpkin-card p-5 sm:p-6 space-y-5">
+          <div>
+            <h2 class="text-lg font-extrabold text-[#364158] mb-1">🏔️ 1. 今次想去日本邊個滑雪區？</h2>
+            <p class="text-xs text-[#6F7C96] mb-3">四大親子友善雪區全收錄 2027 年 1–2 月實地天氣、祭典及本地人食店！</p>
+            <div id="regionGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          </div>
+
+          <div class="pt-4 border-t-2 border-dashed border-[#DFECF8]">
+            <h2 class="text-lg font-extrabold text-[#364158] mb-1">🚦 2. 首頁交通方式偏好（坐車 vs 自駕）</h2>
+            <p class="text-xs text-[#6F7C96] mb-3">揀完之後，App 會幫你自動篩選對應嘅泊車食店或車站步行食店，同埋寫好每日交通提示！</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" data-transport="public" class="transport-choice text-left p-4 rounded-3xl border-2 transition cursor-pointer space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-extrabold text-base text-[#355C85]">🚄 輕鬆坐車（新幹線 / JR / Ski Bus）</span>
+                  <span class="transport-badge shrink-0 text-xs px-2 py-0.5 rounded-full font-bold">零駕車壓力</span>
+                </div>
+                <p class="text-xs text-[#5E6C84] leading-relaxed">最啱唔想喺雪地揸車、帶長輩或去越後湯澤／輕井澤／直達巴士雪場嘅家庭。自動提醒預約特大行李位！</p>
+              </button>
+
+              <button type="button" data-transport="car" class="transport-choice text-left p-4 rounded-3xl border-2 transition cursor-pointer space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-extrabold text-base text-[#8A542B]">🚗 自由自駕（4WD + 冬季雪胎租車）</span>
+                  <span class="transport-badge shrink-0 text-xs px-2 py-0.5 rounded-full font-bold">免費泊車店</span>
+                </div>
+                <p class="text-xs text-[#5E6C84] leading-relaxed">最啱 3–6 人連大量行李雪具、想自由去北海道／白馬本地人食堂同溫泉嘅家庭。內置雪地安全檢查表！</p>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex justify-end">
+            <button id="toStep2Btn" class="px-6 py-3 rounded-full text-sm font-extrabold bg-gradient-to-r from-[#8FC4F0] to-[#B79CE8] text-white shadow-md hover:opacity-95 cursor-pointer">
+              下一步：填寫人數與日期 →
+            </button>
+          </div>
+        </div>
+
+        <!-- 步驟 2：同行人數與日期時間 -->
+        <div id="pstep2" class="hidden pumpkin-card-lav p-5 sm:p-6 space-y-5">
+          <div>
+            <h2 class="text-lg font-extrabold text-[#364158] mb-1">👨‍👩‍👧‍👦 3. 一家大細有幾多人出發？</h2>
+            <p class="text-xs text-[#6F7C96] mb-3">會根據有冇小朋友或長輩，自動調節每日休息時間、親子座敷餐廳同戲雪項目！</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="p-4 rounded-3xl bg-[#F4F9FE] border-2 border-[#D4E6F8] flex items-center justify-between">
+                <div>
+                  <div class="font-extrabold text-sm">🧑 大人</div>
+                  <div class="text-xs text-[#728099]">13 歲或以上</div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" data-counter="adults" data-delta="-1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#C7DFF6] font-extrabold text-base cursor-pointer">−</button>
+                  <span id="cntAdults" class="font-extrabold text-lg w-5 text-center tabular-nums">2</span>
+                  <button type="button" data-counter="adults" data-delta="1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#C7DFF6] font-extrabold text-base cursor-pointer">+</button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-3xl bg-[#FFF6FA] border-2 border-[#F5D3E2] flex items-center justify-between">
+                <div>
+                  <div class="font-extrabold text-sm">🧒 小朋友</div>
+                  <div class="text-xs text-[#728099]">12 歲或以下</div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" data-counter="kids" data-delta="-1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#F3C5D8] font-extrabold text-base cursor-pointer">−</button>
+                  <span id="cntKids" class="font-extrabold text-lg w-5 text-center tabular-nums">1</span>
+                  <button type="button" data-counter="kids" data-delta="1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#F3C5D8] font-extrabold text-base cursor-pointer">+</button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-3xl bg-[#FFF8F1] border-2 border-[#F7DAC0] flex items-center justify-between">
+                <div>
+                  <div class="font-extrabold text-sm">👵 長輩</div>
+                  <div class="text-xs text-[#728099]">重視溫泉與輕鬆步調</div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" data-counter="seniors" data-delta="-1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#F2C9A4] font-extrabold text-base cursor-pointer">−</button>
+                  <span id="cntSeniors" class="font-extrabold text-lg w-5 text-center tabular-nums">2</span>
+                  <button type="button" data-counter="seniors" data-delta="1" class="counter-btn w-8 h-8 rounded-full bg-white border-2 border-[#F2C9A4] font-extrabold text-base cursor-pointer">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t-2 border-dashed border-[#E2D7F5] space-y-3">
+            <h2 class="text-lg font-extrabold text-[#364158]">📅 4. 出發與回程日期（2027年1–2月黃金雪季）</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="block p-3.5 rounded-2xl bg-[#F8FBFF] border-2 border-[#D7E6F7]">
+                <span class="block text-xs font-extrabold text-[#576782] mb-1">🛫 出發日期</span>
+                <input id="startDateInput" type="date" value="2027-01-22" class="w-full bg-transparent font-extrabold text-sm text-[#364158] outline-none" />
+              </label>
+              <label class="block p-3.5 rounded-2xl bg-[#F8FBFF] border-2 border-[#D7E6F7]">
+                <span class="block text-xs font-extrabold text-[#576782] mb-1">🛬 回程日期</span>
+                <input id="endDateInput" type="date" value="2027-01-26" class="w-full bg-transparent font-extrabold text-sm text-[#364158] outline-none" />
+              </label>
+            </div>
+            <div id="dateMatchBanner" class="p-3 rounded-2xl bg-[#F4EFFC] border border-[#DDD0F4] text-xs font-bold text-[#5C4487]">
+              ✨ 正在計算總日數與 2027 限定祭典配對…
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <button id="backStep1Btn" class="px-5 py-2.5 rounded-full text-xs font-extrabold bg-white border-2 border-[#D9E8F7] text-[#5C6A82] cursor-pointer">← 上一步</button>
+            <button id="toStep3Btn" class="px-6 py-3 rounded-full text-sm font-extrabold bg-gradient-to-r from-[#8FC4F0] to-[#B79CE8] text-white shadow-md hover:opacity-95 cursor-pointer">
+              下一步：輸入航班資訊 →
+            </button>
+          </div>
+        </div>
+
+        <!-- 步驟 3：航班資訊與旅程暱稱 -->
+        <div id="pstep3" class="hidden pumpkin-card-peach p-5 sm:p-6 space-y-5">
+          <div>
+            <h2 class="text-lg font-extrabold text-[#364158] mb-1">✈️ 5. 航班資訊（系統會自動配合抵埗與回程時間排程）</h2>
+            <p class="text-xs text-[#6F7C96] mb-3">填大概時間或者真實航班編號都得，首日同最後一日會貼心避開趕時間！</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-4 rounded-3xl bg-[#F5FAFF] border-2 border-[#D3E6F8] space-y-2.5">
+                <div class="font-extrabold text-sm text-[#355C85]">🛫 去程航班（香港 → 日本）</div>
+                <input id="outFlightNo" type="text" placeholder="航班編號（例：CX580 / UO850）" value="CX580" class="w-full px-3 py-2 rounded-xl bg-white border border-[#CEE1F4] text-xs font-bold outline-none" />
+                <div class="grid grid-cols-2 gap-2">
+                  <label class="text-xs text-[#687690]">出發時間
+                    <input id="outDepTime" type="time" value="09:15" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#CEE1F4] font-bold text-xs" />
+                  </label>
+                  <label class="text-xs text-[#687690]">抵日時間
+                    <input id="outArrTime" type="time" value="15:00" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#CEE1F4] font-bold text-xs" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-3xl bg-[#FFF6FA] border-2 border-[#F5D3E2] space-y-2.5">
+                <div class="font-extrabold text-sm text-[#994D6B]">🛬 回程航班（日本 → 香港）</div>
+                <input id="inFlightNo" type="text" placeholder="航班編號（例：CX581 / UO851）" value="CX581" class="w-full px-3 py-2 rounded-xl bg-white border border-[#F0C8D9] text-xs font-bold outline-none" />
+                <div class="grid grid-cols-2 gap-2">
+                  <label class="text-xs text-[#687690]">起飛時間
+                    <input id="inDepTime" type="time" value="16:30" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F0C8D9] font-bold text-xs" />
+                  </label>
+                  <label class="text-xs text-[#687690]">抵港時間
+                    <input id="inArrTime" type="time" value="21:30" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F0C8D9] font-bold text-xs" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <label class="block p-3.5 rounded-2xl bg-white border-2 border-[#F3D8BE]">
+              <span class="block text-xs font-extrabold text-[#8A542B] mb-1">🎀 為呢本手帳起個可愛名字</span>
+              <input id="tripNameInput" type="text" value="雪國暖笠笠家族滑雪之旅" class="w-full bg-transparent font-extrabold text-sm text-[#364158] outline-none" />
+            </label>
+            <label class="block p-3.5 rounded-2xl bg-white border-2 border-[#D9E8F7]">
+              <span class="block text-xs font-extrabold text-[#355C85] mb-1">🎿 家族遊玩步調</span>
+              <select id="paceSelect" class="w-full bg-transparent font-extrabold text-sm text-[#364158] outline-none">
+                <option value="balanced">✨ 輕鬆平衡（上午滑雪＋下午溫泉美食）</option>
+                <option value="ski_focus">⛷️ 熱血滑雪為主（全日雪道＋暖心晚餐）</option>
+                <option value="chill_food">🍜 嘆雪慢活為主（戲雪觀光＋地道食店巡禮）</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <button id="backStep2Btn" class="px-5 py-2.5 rounded-full text-xs font-extrabold bg-white border-2 border-[#F3D8BE] text-[#7D5A44] cursor-pointer">← 上一步</button>
+            <button id="generateTripBtn" class="px-7 py-3.5 rounded-full text-sm sm:text-base font-extrabold bg-gradient-to-r from-[#87C1EE] via-[#B49AE6] to-[#F3A8C4] text-white shadow-lg hover:scale-[1.02] transition cursor-pointer">
+              ✨ 自動度身訂造我嘅家族手帳！
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           VIEW 2: 可愛手繪大按鈕大地圖首頁（日本親子手繪地圖風）
+      ========================================================== -->
+      <section id="mapHomeView" class="hidden space-y-6">
+        <!-- 頂部家族護照摘要條（附水彩雪國插畫縮圖） -->
+        <div class="pumpkin-card p-4 sm:p-5 relative">
+          <div class="washi-sky h-4 w-28 rounded-sm absolute -top-2 left-8 rotate-[-2deg]"></div>
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3.5">
+              <img src="./og-cover.jpg" alt="雪國家族手帳插畫" class="w-full sm:w-28 h-28 sm:h-20 object-cover rounded-2xl border-2 border-[#DCEAF8] shrink-0" />
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span id="summaryRegionTag" class="px-2.5 py-0.5 rounded-full bg-[#E5F2FC] text-[#325A82] text-xs font-extrabold">❄️ 北海道</span>
+                  <span id="summaryTransportTag" class="px-2.5 py-0.5 rounded-full bg-[#FFF2E5] text-[#8A542B] text-xs font-extrabold">🚗 自駕 4WD+雪胎</span>
+                  <span id="summaryDateTag" class="px-2.5 py-0.5 rounded-full bg-[#EFE8FA] text-[#5B4188] text-xs font-extrabold">📅 5日4夜</span>
+                </div>
+                <h2 id="summaryTitle" class="text-xl sm:text-2xl font-extrabold text-[#364158]">雪國暖笠笠家族滑雪之旅</h2>
+                <div id="summaryMeta" class="text-xs font-bold text-[#67758F]">👨‍👩‍👧‍👦 2大 1小 2長輩 ｜ ✈️ 去程 CX580 (15:00抵) ・ 回程 CX581 (16:30飛)</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <button id="quickExportFromMapBtn" class="px-4 py-2 rounded-full text-xs font-extrabold bg-[#EDE5FA] text-[#5B4188] border-2 border-[#D7C7F2] hover:opacity-90 cursor-pointer">
+                📸 匯出 WhatsApp 長圖
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 可愛手繪親子地圖大按鈕區 -->
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-1 px-1">
+            <div class="text-sm font-extrabold text-[#47556F]">🗺️ 點選可愛公仔圖示，打開對應手帳頁：</div>
+            <span class="text-xs font-bold text-[#8A76B5]">✨ 已根據你嘅資料度身排好</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- 大按鈕 1：每日專屬手帳（小熊插畫） -->
+            <button data-goto="itineraryView" class="map-btn pumpkin-card p-5 text-left cursor-pointer relative overflow-hidden group sm:col-span-2 lg:col-span-2 bg-gradient-to-br from-[#FFFFFF] via-[#F5FAFF] to-[#EEF4FF]">
+              <div class="flex items-center justify-between gap-4">
+                <div class="space-y-2">
+                  <span class="inline-block px-3 py-1 rounded-full bg-[#DCEFFC] text-[#2F5985] text-xs font-extrabold">★ 必睇主頁・三大類日程</span>
+                  <h3 class="text-2xl font-extrabold text-[#334059]">🐻 每日專屬手帳日程</h3>
+                  <p class="text-xs sm:text-sm text-[#5F6D87] leading-relaxed">
+                    已按航班同人數自動編排 Day 1 至回程日嘅 <strong>🍜 飲食 ・ 🎿 娛樂 ・ 🚄 交通</strong>！入去可以一鍵換推薦食店、寫小備註同開 Google Maps 導航～
+                  </p>
+                  <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#4D78AD] pt-1">
+                    <span>即刻翻開每日行程</span> <span>→</span>
+                  </div>
+                </div>
+                <div class="shrink-0 hidden sm:block">
+                  <svg viewBox="0 0 110 110" class="w-24 h-24 sm:w-28 sm:h-28">
+                    <circle cx="55" cy="55" r="50" fill="#E3F1FD" stroke="#CBE2F7" stroke-width="3"/>
+                    <circle cx="24" cy="28" r="6" fill="#FFE0C2"/>
+                    <circle cx="88" cy="78" r="7" fill="#E2D4F5"/>
+                    <circle cx="38" cy="34" r="9" fill="#D8B79E"/>
+                    <circle cx="72" cy="34" r="9" fill="#D8B79E"/>
+                    <circle cx="55" cy="54" r="24" fill="#D8B79E"/>
+                    <path d="M33 44 Q55 20 77 44 Z" fill="#9BCBF2"/>
+                    <circle cx="55" cy="24" r="5.5" fill="#FFFFFF"/>
+                    <ellipse cx="55" cy="59" rx="9" ry="7" fill="#FFF8F0"/>
+                    <circle cx="46" cy="52" r="2.6" fill="#465066"/>
+                    <circle cx="64" cy="52" r="2.6" fill="#465066"/>
+                    <circle cx="39" cy="58" r="4" fill="#F5BCD3" opacity="0.75"/>
+                    <circle cx="71" cy="58" r="4" fill="#F5BCD3" opacity="0.75"/>
+                    <circle cx="55" cy="56" r="2.3" fill="#465066"/>
+                    <rect x="36" y="72" width="38" height="9" rx="4.5" fill="#F5BCD3"/>
+                  </svg>
+                </div>
+              </div>
+            </button>
+
+            <!-- 大按鈕 2：在地人美食庫（柴犬插畫） -->
+            <button data-goto="foodLibraryView" class="map-btn pumpkin-card-peach p-5 text-left cursor-pointer relative overflow-hidden">
+              <div class="flex items-start justify-between gap-2">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#FFE9D6] text-[#8E5327] text-xs font-extrabold">日文媒介嚴選</span>
+                  <h3 class="text-xl font-extrabold text-[#364158]">🐕 地道美食庫</h3>
+                  <p class="text-xs text-[#66738C] leading-relaxed">Retty／食べログ／じゃらん本地人愛店，標明免費泊車🅿️與親子座敷！</p>
+                </div>
+                <svg viewBox="0 0 80 80" class="w-16 h-16 shrink-0">
+                  <circle cx="40" cy="40" r="36" fill="#FFF1E2" stroke="#F6D5B6" stroke-width="2.5"/>
+                  <polygon points="22,30 28,15 36,26" fill="#E8B47E"/>
+                  <polygon points="58,30 52,15 44,26" fill="#E8B47E"/>
+                  <circle cx="40" cy="43" r="19" fill="#E8B47E"/>
+                  <ellipse cx="40" cy="49" rx="14" ry="11" fill="#FFF8EE"/>
+                  <circle cx="33" cy="40" r="2.2" fill="#465066"/>
+                  <circle cx="47" cy="40" r="2.2" fill="#465066"/>
+                  <circle cx="27" cy="46" r="3.2" fill="#F5BCD3" opacity="0.75"/>
+                  <circle cx="53" cy="46" r="3.2" fill="#F5BCD3" opacity="0.75"/>
+                  <circle cx="40" cy="45" r="2.3" fill="#465066"/>
+                  <text x="53" y="25" font-size="14">🍜</text>
+                </svg>
+              </div>
+              <div id="mapFoodCount" class="mt-3 text-xs font-extrabold text-[#9A5B2C]">收錄精選在地食店 →</div>
+            </button>
+
+            <!-- 大按鈕 3：交通與雪地自駕指南（雪兔插畫） -->
+            <button data-goto="transportView" class="map-btn pumpkin-card p-5 text-left cursor-pointer relative overflow-hidden">
+              <div class="flex items-start justify-between gap-2">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#E5F4E9] text-[#356649] text-xs font-extrabold">坐車 vs 自駕</span>
+                  <h3 class="text-xl font-extrabold text-[#364158]">🐰 交通與租車</h3>
+                  <p class="text-xs text-[#66738C] leading-relaxed">4WD雪胎租車檢查表、防黑冰貼士、新幹線與機場 Ski Bus 攻略！</p>
+                </div>
+                <svg viewBox="0 0 80 80" class="w-16 h-16 shrink-0">
+                  <circle cx="40" cy="40" r="36" fill="#EBF8EF" stroke="#C5E4CE" stroke-width="2.5"/>
+                  <ellipse cx="32" cy="22" rx="5.5" ry="14" fill="#FFFFFF" stroke="#D8E3EE" stroke-width="1.5"/>
+                  <ellipse cx="48" cy="22" rx="5.5" ry="14" fill="#FFFFFF" stroke="#D8E3EE" stroke-width="1.5"/>
+                  <ellipse cx="32" cy="22" rx="2.5" ry="8" fill="#F9D5E5"/>
+                  <ellipse cx="48" cy="22" rx="2.5" ry="8" fill="#F9D5E5"/>
+                  <circle cx="40" cy="46" r="18" fill="#FFFFFF" stroke="#D8E3EE" stroke-width="1.5"/>
+                  <circle cx="34" cy="44" r="2.2" fill="#465066"/>
+                  <circle cx="46" cy="44" r="2.2" fill="#465066"/>
+                  <circle cx="28" cy="49" r="3.2" fill="#F5BCD3" opacity="0.75"/>
+                  <circle cx="52" cy="49" r="3.2" fill="#F5BCD3" opacity="0.75"/>
+                  <path d="M38 49 Q40 52 42 49" stroke="#465066" stroke-width="1.6" fill="none"/>
+                </svg>
+              </div>
+              <div class="mt-3 text-xs font-extrabold text-[#356649]">查看交通貼士與打勾清單 →</div>
+            </button>
+
+            <!-- 大按鈕 4：2027 天氣穿衣與限定祭典（雪人） -->
+            <button data-goto="weatherFestivalView" class="map-btn pumpkin-card-lav p-5 text-left cursor-pointer relative overflow-hidden">
+              <div class="flex items-start justify-between gap-2">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#EFE7FA] text-[#5C418A] text-xs font-extrabold">2027年1–2月限定</span>
+                  <h3 class="text-xl font-extrabold text-[#364158]">⛄ 天氣與祭典</h3>
+                  <p class="text-xs text-[#66738C] leading-relaxed">即時比對出發日撞中邊個雪祭、樹冰點燈或煙花，附氣溫穿衣圖！</p>
+                </div>
+                <svg viewBox="0 0 80 80" class="w-16 h-16 shrink-0">
+                  <circle cx="40" cy="40" r="36" fill="#F4EEFC" stroke="#DACAF2" stroke-width="2.5"/>
+                  <circle cx="40" cy="54" r="14" fill="#FFFFFF" stroke="#D5E4F4" stroke-width="1.5"/>
+                  <circle cx="40" cy="34" r="11" fill="#FFFFFF" stroke="#D5E4F4" stroke-width="1.5"/>
+                  <rect x="31" y="42" width="18" height="4.5" rx="2" fill="#B9A3E3"/>
+                  <circle cx="36" cy="33" r="1.8" fill="#465066"/>
+                  <circle cx="44" cy="33" r="1.8" fill="#465066"/>
+                  <polygon points="40,35 47,37 40,39" fill="#F2A46F"/>
+                  <text x="53" y="24" font-size="14">🎆</text>
+                </svg>
+              </div>
+              <div id="mapFestivalHint" class="mt-3 text-xs font-extrabold text-[#5C418A]">查看限定節日與防寒裝備 →</div>
+            </button>
+
+            <!-- 大按鈕 5：一鍵匯出手帳長圖 -->
+            <button id="mapExportCardBtn" class="map-btn pumpkin-card-peach p-5 text-left cursor-pointer relative overflow-hidden bg-gradient-to-br from-[#FFFDF9] to-[#FFF4EC]">
+              <div class="flex items-start justify-between gap-2">
+                <div class="space-y-1.5">
+                  <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#FDE6F0] text-[#9A476A] text-xs font-extrabold">WhatsApp 家庭群組必備</span>
+                  <h3 class="text-xl font-extrabold text-[#364158]">📸 匯出手帳長圖</h3>
+                  <p class="text-xs text-[#66738C] leading-relaxed">一鍵畫出雪國晴空馬卡龍手帳長圖（PNG）或精美列印 PDF，Share 俾全家睇！</p>
+                </div>
+                <div class="w-14 h-14 rounded-full bg-[#FFE6D1] border-2 border-[#F5C7A0] flex items-center justify-center text-2xl shrink-0">🎃</div>
+              </div>
+              <div class="mt-3 text-xs font-extrabold text-[#9A476A]">立即預覽並下載長圖 →</div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           VIEW 3: 每日專屬手帳（飲食・娛樂・交通三大類）
+      ========================================================== -->
+      <section id="itineraryView" class="hidden space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-extrabold text-[#364158]">🐻 每日專屬手帳日程</h2>
+            <p class="text-xs text-[#6B7994]">點「🔄 換另一間本地店」可隨時切換推薦；所有備註會自動儲存喺手機！</p>
+          </div>
+          <div id="dayTabsContainer" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div id="dayContentContainer" class="space-y-4"></div>
+      </section>
+
+      <!-- =========================================================
+           VIEW 4: 日本本地人美食庫
+      ========================================================== -->
+      <section id="foodLibraryView" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-extrabold text-[#364158]">🐕 日本本地媒介嚴選・地道親子美食庫</h2>
+            <p class="text-xs text-[#6B7994]">優先由 Retty、食べログ、じゃらん、ハクバメシ挑選出有泊車／交通易達、環境舒適嘅本地人氣店</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button data-foodfilter="all" class="food-filter-btn px-3 py-1.5 rounded-full text-xs font-extrabold border-2 cursor-pointer">全部推薦</button>
+            <button data-foodfilter="parking" class="food-filter-btn px-3 py-1.5 rounded-full text-xs font-extrabold border-2 cursor-pointer">🅿️ 免費停車場</button>
+            <button data-foodfilter="station" class="food-filter-btn px-3 py-1.5 rounded-full text-xs font-extrabold border-2 cursor-pointer">🚶 車站／雪場近</button>
+          </div>
+        </div>
+        <div id="foodListGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
+      <!-- =========================================================
+           VIEW 5: 交通與雪地自駕租車指南
+      ========================================================== -->
+      <section id="transportView" class="hidden space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-2xl font-extrabold text-[#364158]">🐰 坐車 vs 冬季自駕・交通全攻略</h2>
+            <p class="text-xs text-[#6B7994]">可以隨時一鍵切換你嘅行程交通模式，每日日程嘅交通卡亦會即時同步更新！</p>
+          </div>
+          <div class="flex gap-2">
+            <button id="switchPublicBtn" class="px-3.5 py-1.5 rounded-full text-xs font-extrabold border-2 cursor-pointer">🚄 切換成坐車</button>
+            <button id="switchCarBtn" class="px-3.5 py-1.5 rounded-full text-xs font-extrabold border-2 cursor-pointer">🚗 切換成自駕</button>
+          </div>
+        </div>
+        <div id="transportGuideBody" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </section>
+
+      <!-- =========================================================
+           VIEW 6: 2027年1–2月天氣穿衣與限定祭典
+      ========================================================== -->
+      <section id="weatherFestivalView" class="hidden space-y-5">
+        <div>
+          <h2 class="text-2xl font-extrabold text-[#364158]">⛄ 2027年1–2月天氣穿衣 &amp; 期間限定節目</h2>
+          <p class="text-xs text-[#6B7994]">已根據你輸入嘅出發日期，自動高亮行程期間剛好舉辦嘅雪祭與煙花！</p>
+        </div>
+        <div id="weatherCardBox" class="pumpkin-card p-5 space-y-3"></div>
+        <div class="space-y-3">
+          <h3 class="text-lg font-extrabold text-[#364158]">🎆 當地 2027 年 1–2 月期間限定盛事</h3>
+          <div id="festivalListBox" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- =========================================================
+         懸浮右下角：草間柔和波點旋轉黑膠小音樂盒按鈕
+    ========================================================== -->
+    <div class="no-print fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2">
+      <div id="bgmPanel" class="hidden w-80 max-w-[92vw] pumpkin-card-lav p-4 shadow-2xl space-y-3">
+        <div class="flex items-center justify-between">
+          <div class="font-extrabold text-sm text-[#4A3B6E]">🎵 雪國療癒三合一音樂盒</div>
+          <button id="closeBgmPanelBtn" class="w-7 h-7 rounded-full bg-[#F4EFFC] text-xs font-extrabold cursor-pointer">✕</button>
+        </div>
+
+        <!-- 內置離線八音盒 -->
+        <div class="p-3 rounded-2xl bg-[#F5FAFF] border border-[#D4E6F8] space-y-2">
+          <div class="text-xs font-extrabold text-[#355C85]">① 離線治癒鋼琴八音盒（雪山冇網都播到）</div>
+          <div class="grid grid-cols-1 gap-1.5">
+            <button id="playTrackMononoke" class="px-3 py-2 rounded-xl text-xs font-extrabold text-left bg-white border border-[#C9E1F6] hover:bg-[#EAF4FD] cursor-pointer">
+              🌲 幽靈公主・雪山森林空靈氛圍（點掣試聽）
+            </button>
+            <button id="playTrackSakamoto" class="px-3 py-2 rounded-xl text-xs font-extrabold text-left bg-white border border-[#DDD0F4] hover:bg-[#F3EEFC] cursor-pointer">
+              ✨ Merry Christmas Mr. Lawrence・金沙夜色鋼琴氛圍
+            </button>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <label class="flex items-center gap-1.5 text-xs font-bold text-[#66738C]">
+              🔊 音量
+              <input id="bgmVolume" type="range" min="0.01" max="0.15" step="0.01" value="0.06" class="w-24 accent-[#A68DE0]" />
+            </label>
+            <button id="stopAudioBtn" class="px-3 py-1 rounded-full text-xs font-extrabold bg-[#FDE7F0] text-[#914363] cursor-pointer">⏹ 暫停</button>
+          </div>
+        </div>
+
+        <!-- 正版串流原曲純音樂 -->
+        <div class="p-3 rounded-2xl bg-[#FFF7F0] border border-[#F6D7BC] space-y-1.5">
+          <div class="text-xs font-extrabold text-[#8A542B]">② 正版原曲純音樂串流（YouTube / Spotify）</div>
+          <div class="flex flex-wrap gap-1.5">
+            <a href="https://www.youtube.com/results?search_query=Princess+Mononoke+Theme+Piano+Instrumental+Joe+Hisaishi" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full bg-white border border-[#F2CCA9] text-xs font-bold text-[#7C4B27] hover:underline">▶ 幽靈公主純音樂</a>
+            <a href="https://www.youtube.com/results?search_query=Merry+Christmas+Mr+Lawrence+Ryuichi+Sakamoto+Piano" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full bg-white border border-[#F2CCA9] text-xs font-bold text-[#7C4B27] hover:underline">▶ 坂本龍一原曲鋼琴</a>
+          </div>
+        </div>
+
+        <!-- 本機 MP3 匯入 -->
+        <div class="p-3 rounded-2xl bg-[#F5FBF7] border border-[#C9E5D2] space-y-1.5">
+          <div class="text-xs font-extrabold text-[#326447]">③ 匯入自己嘅 MP3 / M4A 背景音樂</div>
+          <input id="localAudioInput" type="file" accept="audio/*" class="text-xs w-full text-[#54627A]" />
+          <audio id="localAudioPlayer" controls class="hidden w-full h-8 mt-1"></audio>
+        </div>
+
+        <div id="bgmStatusText" class="text-xs font-bold text-center text-[#7865A3]">目前狀態：已暫停・按曲目開始播放</div>
+      </div>
+
+      <button id="toggleBgmFab" class="w-14 h-14 rounded-full border-4 border-white shadow-xl bg-gradient-to-br from-[#CBE4F9] via-[#E2D4F5] to-[#FFE0C2] flex items-center justify-center relative cursor-pointer hover:scale-105 transition" title="打開療癒背景音樂盒">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#F4B4CD] absolute top-1.5 left-3"></span>
+        <span class="w-2 h-2 rounded-full bg-[#FFFFFF] absolute bottom-2 left-2.5"></span>
+        <span class="w-2.5 h-2.5 rounded-full bg-[#B29AE0] absolute top-2.5 right-2"></span>
+        <span id="fabDiscIcon" class="w-7 h-7 rounded-full bg-white/90 flex items-center justify-center text-sm shadow-sm">🎵</span>
+      </button>
+    </div>
+
+    <!-- =========================================================
+         一鍵匯出手帳長圖（Canvas PNG）＋ 列印彈窗
+    ========================================================== -->
+    <div id="exportModal" class="no-print hidden fixed inset-0 z-50 bg-[#2E3A52]/45 backdrop-blur-sm flex items-center justify-center p-3">
+      <div class="pumpkin-card w-full max-w-2xl max-h-[90vh] overflow-y-auto p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="text-lg font-extrabold text-[#364158]">📸 匯出雪國晴空手帳長圖（WhatsApp Share 用）</h3>
+            <p class="text-xs text-[#6E7C96]">已經即時幫你畫好高清粉彩手帳長圖！可直接下載 PNG 傳去家庭群組，或者按列印存成 PDF。</p>
+          </div>
+          <button id="closeExportModalBtn" class="w-8 h-8 rounded-full bg-[#EDF4FC] font-extrabold text-sm cursor-pointer">✕</button>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button id="downloadPngBtn" class="px-5 py-2.5 rounded-full text-xs font-extrabold bg-gradient-to-r from-[#87C1EE] to-[#B49AE6] text-white shadow cursor-pointer">
+            ⬇️ 下載手帳長圖（PNG）
+          </button>
+          <button id="printPdfBtn" class="px-5 py-2.5 rounded-full text-xs font-extrabold bg-[#FFF1E4] text-[#8A542B] border-2 border-[#F5D6BA] cursor-pointer">
+            🖨️ 列印 / 儲存 PDF
+          </button>
+        </div>
+
+        <div class="rounded-2xl border-2 border-[#DCEAF8] bg-[#F7FBFF] p-2 overflow-hidden">
+          <canvas id="exportCanvas" class="w-full h-auto rounded-xl"></canvas>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const SKI_DB = {
+      hokkaido: {
+        id: "hokkaido",
+        name: "北海道（二世古・富良野・札幌）",
+        shortName: "北海道粉雪區",
+        emoji: "❄️",
+        airport: "新千歲機場 (CTS)",
+        tempRange: "-10℃ ～ -3℃（富良野內陸可低至 -15℃）",
+        snowFeature: "世界級乾爽粉雪（Japow）巔峰期！1 月二世古平均 10 日有 8 日落雪。",
+        clothing: [
+          "底層：發熱保暖內衣（Heattech 極暖）＋ 羊毛長襪",
+          "中層：抓絨衣或輕羽絨背心（室內暖氣足方便除）",
+          "外層：防風防水雪服＋必戴脖圍（Neck Warmer）及護耳冷帽",
+          "鞋履：深紋防滑雪靴（或機場買防滑鞋套）＋長輩備鞋底暖包"
+        ],
+        transitTips: [
+          "新千歲機場直接搭「北海道 Resort Liner」預約制直達巴士去二世古／留壽都／富良野，免搬行李轉車！",
+          "往返札幌市區及小樽乘搭 JR 快速 Airport 號（約 37 分鐘），建議預訂指定席 u-seat 坐得更舒服。",
+          "如遇暴雪 JR 可能延誤，回程日建議預早 3–4 小時出發往新千歲機場（機場內有拉麵道場同哆啦A夢樂園好行！）。"
+        ],
+        carTips: [
+          "北海道冬季（11–4月）租車幾乎全車免費標配雪胎，但務必揀選「4WD 四輪驅動」車款（例如 Toyota Sienta 4WD / Noah 4WD）。",
+          "推薦於機場租車櫃檯加購「HEP 北海道高速公路周遊券」＋ NOC 全險。",
+          "留意清晨與傍晚十字路口極滑「壓雪黑冰」，減速距離需為平時 3 倍，泊車過夜前豎起水撥！"
+        ],
+        festivals: [
+          { name: "第52回 層雲峽溫泉冰瀑祭", start: "2027-01-23", end: "2027-03-07", time: "平日17:00–21:30｜週末11:00–21:30", note: "七彩點燈冰雕城堡＋冰滑梯，附設大型停車場" },
+          { name: "千歲・支笏湖冰濤祭「冰之美術館」", start: "2027-01-30", end: "2027-02-23", time: "10:00–20:00（點燈16:30起）", note: "距新千歲機場僅約40分鐘，夢幻支笏湖藍冰雕" },
+          { name: "第77回 札幌雪祭", start: "2027-02-04", end: "2027-02-11", time: "全日開放（點燈至22:00）", note: "大通公園巨型雪雕＋つどーむ室內暖氣親子滑梯會場" },
+          { name: "小樽雪燈之路", start: "2027-02-06", end: "2027-02-13", time: "17:00–21:00", note: "小樽運河飄浮玻璃燭光，一家大細影相極治癒" }
+        ],
+        activities: [
+          { title: "二世古 Hanazono / 留壽都親子粉雪體驗", type: "滑雪與戲雪", desc: "設中文／英語溫柔教練＋魔毯兒童雪道＋充氣雪圈滑梯，長輩可喺木屋雪景 Lounge 嘆熱朱古力。", query: "Niseko Hanazono Resort Hokkaido" },
+          { title: "富良野精靈露台＆雪地漫步", type: "雪國觀光", desc: "森林小木屋手作村，黃昏點燈後似足童話世界，設有免費大型停車場，唔滑雪都超好玩。", query: "Ningle Terrace Furano" },
+          { title: "札幌手稻／つどーむ雪上樂園＋天然溫泉", type: "親子放電＋浸浴", desc: "小朋友玩雪盆堆雪人，長輩同大人歎北海道美人湯露天雪見溫泉。", query: "Sapporo Teine Ski Resort" },
+          { title: "小樽運河復古散步＆北一硝子茶室", type: "慢活逛街", desc: "平路為主好行，煤油燈咖啡室飲北海道鮮奶咖啡、買六花亭與 LeTAO 手信。", query: "Otaru Canal Hokkaido" }
+        ],
+        foods: [
+          { name: "手打蕎麦 いちむら", area: "倶知安・山田", dish: "十割手打蕎麥麵・天丼", parking: true, stationNear: false, family: "溫潤木屋寬敞舒適，長輩大愛清爽和食", source: "Retty 地元人氣店", query: "手打蕎麦 いちむら 倶知安" },
+          { name: "スープカレー つばらつばら", area: "倶知安・山田", dish: "北海道甜蔬菜湯咖哩（可選0辣）", parking: true, stationNear: false, family: "辣度自由揀，小朋友食甜咖哩、大人食微辣暖胃", source: "たびらい推薦", query: "スープカレー つばらつばら 倶知安" },
+          { name: "農家のそばや 羊蹄山", area: "倶知安・富士見", dish: "農家石臼手打蕎麥・炸蔬菜", parking: true, stationNear: false, family: "大片落地窗望羊蹄山雪景，泊車位充足", source: "じゃらん高分", query: "農家のそばや 羊蹄山 倶知安" },
+          { name: "手作りキッチン・なり田", area: "倶知安町中心", dish: "手工漢堡扒・滑蛋定食", parking: true, stationNear: true, family: "本地人日常愛店，價錢親民唔係遊客天價", source: "Retty 地元愛店", query: "手作りキッチン なり田 倶知安" },
+          { name: "千成（しゃぶしゃぶ）", area: "富良野", dish: "北海道豬牛暖心涮涮鍋", parking: true, stationNear: true, family: "滑完雪全家圍爐打邊爐最治癒，座位闊落", source: "Honda租車當地員工", query: "千成 しゃぶしゃぶ 富良野" },
+          { name: "カンパーナ六花亭", area: "富良野清水山", dish: "限定現烤甜點・雪原咖啡", parking: true, stationNear: false, family: "超大停車場＋無敵雪景玻璃窗，歇腳滿分", source: "當地定番", query: "カンパーナ六花亭 富良野" }
+        ]
+      },
+      nagano: {
+        id: "nagano",
+        name: "長野（輕井澤・白馬・野澤溫泉）",
+        shortName: "長野信州雪區",
+        emoji: "🌲",
+        airport: "東京羽田 (HND) / 成田 (NRT)",
+        tempRange: "輕井澤 -6℃ ～ +3℃ ｜ 白馬／野澤 -8℃ ～ 0℃",
+        snowFeature: "輕井澤晴天率極高最啱新手家庭；白馬與野澤坐擁北阿爾卑斯厚實天然粉雪。",
+        clothing: [
+          "輕井澤：晴朗日夜溫差大，採洋蔥式穿法（羽絨＋保暖內衣）",
+          "白馬／野澤：高海拔雪山風較大，配齊防水雪服、防水手套與防霧雪鏡",
+          "長輩貼士：溫泉街路面易結薄冰，必備防滑雪靴與暖貼"
+        ],
+        transitTips: [
+          "由東京站搭「北陸新幹線」只需約 65 分鐘直達輕井澤站！落車南口即係王子大飯店滑雪場同 Outlet，零難度！",
+          "去白馬村可搭北陸新幹線到長野站，再轉乘直達高速巴士「白馬特急巴」（約 75 分鐘）。",
+          "記得喺 JR 官網預先預約「特大荷物スペース（大件行李位）」，放雪具同行李箱唔使煩。"
+        ],
+        carTips: [
+          "由東京出發租車去長野，必須主動勾選「スタッドレスタイヤ（雪胎）」＋「4WD」（東京市區車預設唔係雪胎！）。",
+          "強烈建議搭新幹線到「輕井澤站」或「長野站」先喺當地取車，當地租車行標配雪胎＋免揸東京塞車路段！",
+          "輕井澤星野區及白馬各大雪場均設寬敞免費停車場，一家大細自駕非常順手。"
+        ],
+        festivals: [
+          { name: "輕井澤冬季嘉年華「冬ものがたり 2026-27」", start: "2026-11-21", end: "2027-02-28", time: "傍晚點燈 17:00–22:00", note: "全鎮森林點燈、輕井澤駅北口活動與冰壺體驗" },
+          { name: "野澤溫泉 道祖神火祭", start: "2027-01-15", end: "2027-01-15", time: "19:00–22:00", note: "日本三大火祭！⚠️ 2027年須憑村內住宿入場券進場" },
+          { name: "白馬八方尾根 5週連續週末煙花祭", start: "2027-01-16", end: "2027-02-13", time: "每週六 20:00（名木山區）", note: "住八方周邊民宿／酒店望出窗都睇到，唔怕凍親小朋友" }
+        ],
+        activities: [
+          { title: "輕井澤王子大飯店滑雪場＆雪上兒童公園", type: "新手親子首選", desc: "晴天率90%！設專用圍欄雪橇區與雪地扶手電梯，隔離就係輕井澤 Prince Shopping Plaza，長輩可逛街飲茶。", query: "Karuizawa Prince Hotel Ski Resort" },
+          { title: "星野榆樹街小鎮＆蜻蜓之湯溫泉", type: "森系慢活", desc: "沿溪流雪景木屋行街食麵包，再浸星野天然源泉「トンボの湯」，全家老幼超放鬆。", query: "Harunire Terrace Karuizawa" },
+          { title: "白馬岩岳 Mountain Harbor 雪山全景露台", type: "絕景打卡", desc: "唔滑雪都可坐纜車上山頂，對住北阿爾卑斯雪山食麵包飲熱湯，震撼又輕鬆。", query: "Hakuba Iwatake Mountain Harbor" },
+          { title: "白馬八方／咲花親子緩坡滑雪", type: "天然粉雪體驗", desc: "咲花雪道極寬敞平緩，最適合小朋友學轉彎，附近有大量地道木屋餐廳。", query: "Hakuba Happo-One Sakka Slope" }
+        ],
+        foods: [
+          { name: "村民食堂（輕井澤星野區）", area: "中輕井澤", dish: "信州山賊燒定食・味噌鍋麵", parking: true, stationNear: true, family: "親子神店！兒童餐具齊全、歡迎帶嬰兒食品，星野免費接駁巴可達", source: "星野在地親子指南", query: "村民食堂 軽井沢" },
+          { name: "沢村 Bakery & Restaurant", area: "輕井澤榆樹街", dish: "窯烤麵包・信州漢堡扒玉米湯", parking: true, stationNear: true, family: "森林木屋配兒童椅，早午餐同晚餐都極舒適", source: "在地親子口碑", query: "ベーカリー＆レストラン沢村 ハルニレテラス" },
+          { name: "おらんち食堂", area: "西輕井澤", dish: "暖心信州家常定食・炸雞定食", parking: true, stationNear: false, family: "有和室座敷＋免費停車場，價錢親民超地道", source: "輕井澤在地媽媽推", query: "おらんち食堂 軽井沢" },
+          { name: "Il Sogno イル・ソーニョ", area: "輕井澤榆樹街 D棟", dish: "高原鮮蔬窯烤 Pizza・意粉", parking: true, stationNear: true, family: "一家大細 Share Pizza 最開心，泊車方便", source: "Retty 子連れOK", query: "イル・ソーニョ 軽井沢" },
+          { name: "Tori Co. 虜", area: "白馬・和田野之森", dish: "備長炭串燒・暖胃雞湯鍋", parking: true, stationNear: true, family: "咲花雪場步行幾百米，Family-style 輕鬆寬敞", source: "白馬地元誌 ハクバメシ", query: "Tori Co Hakuba" },
+          { name: "City Coffee Hakuba", area: "白馬・旅籠丸八", dish: "手捏飯糰・發酵味噌湯・和菓子", parking: true, stationNear: true, family: "靜謐和風「白馬休憩所」，長輩同細路歇腳滿分", source: "白馬地元誌 ハクバメシ", query: "City Coffee Hakuba" }
+        ]
+      },
+      niigata: {
+        id: "niigata",
+        name: "新潟（越後湯澤・苗場・舞子）",
+        shortName: "新潟越後湯澤",
+        emoji: "🌾",
+        airport: "東京羽田 (HND) / 成田 (NRT)",
+        tempRange: "-4℃ ～ +2℃",
+        snowFeature: "日本頂級「豪雪地帶」雪量驚人！離東京新幹線最快只需 75 分鐘，體感比北海道溫和。",
+        clothing: [
+          "防水優先：越後湯澤雪質略濕，揀耐水壓 10,000mm+ 雪服同防水手套最關鍵",
+          "內搭透氣排汗衫，滑完雪即入車站或溫泉旅館暖氣極足",
+          "備防滑鞋套行越後湯澤溫泉街，免得融雪路面跣腳"
+        ],
+        transitTips: [
+          "東京站搭「上越新幹線」約 75 分鐘直達越後湯澤站！完全唔使揸雪地車，長輩同小朋友坐得最安心！",
+          "GALA 湯澤站落新幹線即係滑雪中心；舞子／苗場／岩原均有免費或直達雪場接駁巴士。",
+          "越後湯澤站內「CoCoLo 湯澤」超好行，落雪凍可以全程室內食飯買米買手信。"
+        ],
+        carTips: [
+          "越後湯澤屬特豪雪地區，自駕必須 4WD ＋ 雪胎，並且建議喺越後湯澤站當地租車（避免行關越隧道大雪路段）。",
+          "市區名店如小嶋屋、人参亭、へぎそば しんばし 均有寬敞免費停車場，自駕去十日町秘境食蕎麥麵好方便！",
+          "每日朝早出車前記得用車載雪掃清走車頂積雪，免煞車時雪塊跌落擋風玻璃。"
+        ],
+        festivals: [
+          { name: "湯澤冬花火 2027（岩原滑雪場特別夜）", start: "2027-01-23", end: "2027-02-13", time: "1/23、1/30、2/13 夜晚施放", note: "寬闊雪道上空近距離綻放冬日煙花，一家大細超驚喜" },
+          { name: "湯澤冬花火 2027（苗場／町內雪場巡迴）", start: "2026-12-31", end: "2027-03-13", time: "特定週六 20:15（夜滑後）", note: "住苗場王子等雪場酒店開窗或步出門即睇" }
+        ],
+        activities: [
+          { title: "舞子スノーリゾート / 岩原親子大雪道", type: "全家友善雪場", desc: "越後湯澤站免費接駁巴 15–20 分鐘即達，超闊緩坡＋完善 Kids Park，新手小朋友極快上手。", query: "Maiko Snow Resort Niigata" },
+          { title: "GALA 湯澤雪上樂園＆雪景纜車", type: "車站直結", desc: "新幹線落車直達！唔滑雪都可以坐纜車睇雪國全景同玩雪盆。", query: "GALA Yuzawa Snow Resort" },
+          { title: "越後湯澤溫泉街＆CoCoLo 清酒／米麴體驗", type: "慢活文化", desc: "長輩大人可試 500 円越後清酒試飲館，小朋友食爆彈飯糰同雪室雪糕，全室內唔怕凍。", query: "CoCoLo Yuzawa" },
+          { title: "湯澤高原全景纜車（世界最大級）", type: "絕景戲雪", desc: "離車站步行可達！坐 166 人超大纜車 7 分鐘上山頂玩雪上飛碟、飲雪頂咖啡。", query: "Yuzawa Kogen Panorama Park" }
+        ],
+        foods: [
+          { name: "へぎそば しんばし", area: "越後湯澤", dish: "手打布海苔へぎそば・山菜天婦羅", parking: true, stationNear: true, family: "木盒大盤蕎麥麵最啱全家一齊 Share，彈牙滑溜", source: "里山十帖在地推薦", query: "しんばし 越後湯沢 そば" },
+          { name: "小嶋屋総本店", area: "十日町／湯澤周邊", dish: "百年老字號布海苔蕎麥・炸豬排飯", parking: true, stationNear: false, family: "超大停車場＋寬敞和室座敷，帶長輩小朋友零壓力", source: "新潟本地定番", query: "小嶋屋総本店 新潟" },
+          { name: "人参亭（Ninjintei）", area: "越後湯澤", dish: "越後糯豚厚切炸豬排・南魚沼越光米", parking: true, stationNear: true, family: "外脆內嫩、越光米香到喊，細路仔可以食兩碗飯！", source: "越後湯澤旅館推薦", query: "人参亭 越後湯沢" },
+          { name: "CoCoLo 湯澤 爆彈飯糰「雪ん洞」", area: "越後湯澤站內", dish: "南魚沼越光米巨型手捏飯糰＋味噌湯", parking: true, stationNear: true, family: "新幹線落車零吹風直達，老幼都愛暖笠笠飯糰", source: "車站公式必食", query: "雪ん洞 越後湯沢" },
+          { name: "味処 ささ", area: "越後湯澤溫泉街", dish: "日本海刺身・炭烤魚・收尾飯糰", parking: false, stationNear: true, family: "當地溫泉旅館私藏居酒屋，溫馨地道有人情味", source: "越後之宿いなもと推", query: "味処 ささ 越後湯沢" }
+        ]
+      },
+      tohoku: {
+        id: "tohoku",
+        name: "東北（山形藏王溫泉）",
+        shortName: "山形藏王樹冰",
+        emoji: "♨️",
+        airport: "仙台機場 (SDJ) / 東京轉新幹線",
+        tempRange: "山腳 -5℃ ～ 0℃ ｜ 山頂樹冰區 -15℃ ～ -10℃",
+        snowFeature: "世界罕見自然奇景「樹冰 Snow Monsters」＋ 千年強酸性硫磺美肌溫泉，唔滑雪都係人生必去！",
+        clothing: [
+          "山頂樹冰區極凍極大風：必備防風羽絨、防風面罩／頸巾、滑雪手套",
+          "手機保護：山頂 -15℃ 易秒跌電，機背貼一塊暖貼最穩陣",
+          "浸完硫磺溫泉記得除銀飾（會變黑！）同多飲水保濕"
+        ],
+        transitTips: [
+          "由東京搭山形新幹線到「山形站」（約 2 小時 40 分），出站搭直達「藏王溫泉巴士」（約 40 分鐘）即達溫泉街！",
+          "由仙台機場出發亦可乘搭冬季直達高速巴士往藏王溫泉，一家大細唔使自己行結冰山路。",
+          "藏王樹冰纜車極受歡迎，建議一早 8:30 前或網上預訂優先票減少長輩排隊時間。"
+        ],
+        carTips: [
+          "往藏王溫泉係連續上山髮夾雪路，嚴格必須 4WD ＋ 雪胎，冇雪地駕駛經驗建議改搭山形站直達巴士！",
+          "若熟悉雪地自駕，可順遊銀山溫泉（周邊停車場換接駁巴）及藏王狐狸村，自由度超高。",
+          "當地名店「ろばた」同「山口餅屋」均設有免費停車場，泊車方便。"
+        ],
+        festivals: [
+          { name: "藏王溫泉 樹冰夜間點燈（Snow Monster Light-up）", start: "2026-12-26", end: "2027-02-23", time: "精選31晚 17:00–21:00", note: "唔識滑雪都可搭纜車或雪地車 Night Cruiser 近距離睇夢幻點燈樹冰！" },
+          { name: "猪苗代滑雪場「いなスキ！雪花火」", start: "2026-12-19", end: "2027-03-13", time: "1月 18:00｜2月 18:30", note: "傍晚 6 點開波唔會太夜，照顧早睡小朋友（自駕延伸推薦）" }
+        ],
+        activities: [
+          { title: "藏王纜車地藏山頂線・樹冰奇觀巡禮", type: "世界級絕景", desc: "坐纜車飛越成片「雪怪樹冰」，山頂餐廳可望住雪怪飲熱可可，長輩小朋友零負擔打卡。", query: "Zao Ropeway Yamagata" },
+          { title: "藏王溫泉滑雪場・上之台親子雪道", type: "輕鬆滑雪", desc: "坡度溫和、雪質超輕粉，隔離就有溫泉足湯，滑完兩轉即刻暖腳。", query: "Zao Onsen Ski Resort" },
+          { title: "藏王溫泉街湯巡り＆大露天風呂體驗", type: "千年溫泉", desc: "漫步白煙裊裊嘅復古溫泉街，浸乳白色硫磺泉消除疲勞，順路買熱辣辣溫泉蛋。", query: "Zao Onsen Street Yamagata" },
+          { title: "山形霞城公園／文翔館復古雪景半日遊", type: "回程慢活", desc: "返山形站搭新幹線前輕鬆逛大正洋風古建築，食山形牛定食買櫻桃果凍手信。", query: "Bunshokan Yamagata" }
+        ],
+        foods: [
+          { name: "ろばた（藏王爐端）", area: "藏王溫泉街", dish: "藏王名物成吉思汗烤羊肉・山形芋煮鍋", parking: true, stationNear: true, family: "附免費停車場（10個位），山小屋溫馨感，暖鍋配烤肉超幸福", source: "ゆこゆこ地元精選", query: "ろばた 蔵王温泉" },
+          { name: "山口餅屋", area: "藏王溫泉街", dish: "現搗毛豆麻糬（ずんだ）・核桃／蘿蔔泥麻糬", parking: true, stationNear: true, family: "附免費停車場（3個位），軟糯香甜，長輩同小朋友必愛下午茶", source: "ゆこゆこ地元精選", query: "山口餅屋 蔵王温泉" },
+          { name: "溫泉街熱辣辣玉こんにゃく", area: "藏王溫泉街各店", dish: "秘製醬油慢煮圓形蒟蒻串", parking: false, stationNear: true, family: "浸完溫泉散步即買即食，山形冬日靈魂暖手小食", source: "じゃらん口コミ", query: "蔵王温泉 玉こんにゃく" },
+          { name: "Forest Inn Sangoro 山小屋餐廳", area: "藏王中央雪道", dish: "熱騰騰芝士咖哩・山形豚湯麵", parking: false, stationNear: true, family: "雪道旁超暖心歐風木屋，景觀一流", source: "Google 4.5高評", query: "Forest Inn Sangoro Zao" }
+        ]
+      }
+    };
+
+    const STORAGE_KEY = "snow_sky_techo_state_v1";
+    let state = {
+      configured: false,
+      step: 1,
+      regionId: "hokkaido",
+      transport: "car",
+      adults: 2,
+      kids: 1,
+      seniors: 2,
+      startDate: "2027-01-22",
+      endDate: "2027-01-26",
+      outFlightNo: "CX580",
+      outDepTime: "09:15",
+      outArrTime: "15:00",
+      inFlightNo: "CX581",
+      inDepTime: "16:30",
+      inArrTime: "21:30",
+      tripName: "雪國暖笠笠家族滑雪之旅",
+      pace: "balanced",
+      selectedDayIdx: 0,
+      foodFilter: "all",
+      elderMode: false,
+      dayFoodIndex: {},
+      dayNotes: {},
+      checklist: {}
+    };
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = { ...state, ...JSON.parse(raw) };
+      } catch (e) {}
+    }
+
+    function getTripDays() {
+      const s = new Date(state.startDate + "T00:00:00");
+      const e = new Date(state.endDate + "T00:00:00");
+      if (isNaN(s) || isNaN(e) || e < s) return [state.startDate];
+      const days = [];
+      const cur = new Date(s);
+      while (cur <= e && days.length < 12) {
+        days.push(`${cur.getFullYear()}-${String(cur.getMonth() + 1).padStart(2, "0")}-${String(cur.getDate()).padStart(2, "0")}`);
+        cur.setDate(cur.getDate() + 1);
+      }
+      return days;
+    }
+
+    function formatDateHK(iso) {
+      const d = new Date(iso + "T00:00:00");
+      if (isNaN(d)) return iso;
+      return `${d.getMonth() + 1}月${d.getDate()}日（週${["日","一","二","三","四","五","六"][d.getDay()]}）`;
+    }
+
+    function getMatchingFestivals(region, startIso, endIso) {
+      return region.festivals.filter(f => !(f.end < startIso || f.start > endIso));
+    }
+
+    function mapsUrl(query) {
+      return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+    }
+
+    const views = ["passportView", "mapHomeView", "itineraryView", "foodLibraryView", "transportView", "weatherFestivalView"];
+
+    function showView(viewId) {
+      views.forEach(v => document.getElementById(v).classList.toggle("hidden", v !== viewId));
+      const inPassport = viewId === "passportView";
+      const inMap = viewId === "mapHomeView";
+      document.getElementById("navBackMapBtn").classList.toggle("hidden", inPassport || inMap);
+      document.getElementById("editPassportBtn").classList.toggle("hidden", inPassport);
+      document.getElementById("openExportBtn").classList.toggle("hidden", inPassport);
+
+      if (viewId === "mapHomeView") renderMapHome();
+      if (viewId === "itineraryView") renderItinerary();
+      if (viewId === "foodLibraryView") renderFoodLibrary();
+      if (viewId === "transportView") renderTransportView();
+      if (viewId === "weatherFestivalView") renderWeatherFestivalView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderPassportUI() {
+      const rg = document.getElementById("regionGrid");
+      rg.innerHTML = Object.values(SKI_DB).map(r => {
+        const active = state.regionId === r.id;
+        return `
+          <button type="button" data-region="${r.id}" class="region-pick text-left p-4 rounded-3xl border-2 transition cursor-pointer ${
+            active ? "bg-[#EDF6FF] border-[#8CC3F0] shadow-sm" : "bg-white/80 border-[#E2ECF7] hover:bg-[#F5FAFF]"
+          }">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-extrabold text-sm text-[#344058]">${r.emoji} ${r.name}</span>
+              ${active ? '<span class="text-xs px-2 py-0.5 rounded-full bg-[#8CC3F0] text-white font-bold">已揀</span>' : ''}
+            </div>
+            <div class="text-xs text-[#697690]">${r.tempRange}</div>
+            <div class="text-xs text-[#7E69A8] font-bold mt-1">限定盛事 ${r.festivals.length} 項 ・ 在地美食 ${r.foods.length} 間</div>
+          </button>
+        `;
+      }).join("");
+
+      rg.querySelectorAll(".region-pick").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.regionId = btn.dataset.region;
+          state.dayFoodIndex = {};
+          saveState();
+          renderPassportUI();
+          updateDateMatchBanner();
+        });
+      });
+
+      document.querySelectorAll(".transport-choice").forEach(btn => {
+        const active = state.transport === btn.dataset.transport;
+        btn.style.backgroundColor = active ? (btn.dataset.transport === "car" ? "#FFF6EC" : "#EDF6FF") : "#FFFFFF";
+        btn.style.borderColor = active ? (btn.dataset.transport === "car" ? "#F0B989" : "#8CC3F0") : "#E2ECF7";
+        const badge = btn.querySelector(".transport-badge");
+        badge.style.backgroundColor = active ? (btn.dataset.transport === "car" ? "#FFD9B8" : "#CBE4F9") : "#F2F5FA";
+      });
+
+      document.getElementById("cntAdults").textContent = state.adults;
+      document.getElementById("cntKids").textContent = state.kids;
+      document.getElementById("cntSeniors").textContent = state.seniors;
+      document.getElementById("startDateInput").value = state.startDate;
+      document.getElementById("endDateInput").value = state.endDate;
+      document.getElementById("outFlightNo").value = state.outFlightNo;
+      document.getElementById("outDepTime").value = state.outDepTime;
+      document.getElementById("outArrTime").value = state.outArrTime;
+      document.getElementById("inFlightNo").value = state.inFlightNo;
+      document.getElementById("inDepTime").value = state.inDepTime;
+      document.getElementById("inArrTime").value = state.inArrTime;
+      document.getElementById("tripNameInput").value = state.tripName;
+      document.getElementById("paceSelect").value = state.pace;
+
+      [1, 2, 3].forEach(n => document.getElementById(`pstep${n}`).classList.toggle("hidden", state.step !== n));
+      document.querySelectorAll(".pstep-dot").forEach(dot => {
+        const n = Number(dot.dataset.pstep);
+        if (n === state.step) { dot.style.backgroundColor = "#B69CE6"; dot.style.color = "#FFFFFF"; }
+        else if (n < state.step) { dot.style.backgroundColor = "#D8ECFC"; dot.style.color = "#325A82"; }
+        else { dot.style.backgroundColor = "#F0F5FA"; dot.style.color = "#7C8AA3"; }
+      });
+      updateDateMatchBanner();
+    }
+
+    function updateDateMatchBanner() {
+      const region = SKI_DB[state.regionId];
+      const days = getTripDays();
+      const matched = getMatchingFestivals(region, days[0], days[days.length - 1]);
+      const banner = document.getElementById("dateMatchBanner");
+      banner.innerHTML = matched.length > 0
+        ? `🎉 總共 <strong>${days.length} 日 ${Math.max(0, days.length - 1)} 夜</strong>！好幸運呀～你嘅日期剛好撞中 <strong>${matched.map(m => m.name).join("、")}</strong>，系統會自動幫你排入行程！`
+        : `✨ 總共 <strong>${days.length} 日 ${Math.max(0, days.length - 1)} 夜</strong>（${region.shortName}黃金粉雪期）！已準備好當地人氣滑雪道、溫泉同本地人食店。`;
+    }
+
+    function renderMapHome() {
+      const region = SKI_DB[state.regionId];
+      const days = getTripDays();
+      const matched = getMatchingFestivals(region, days[0], days[days.length - 1]);
+      document.getElementById("headerSubtitle").textContent = `${region.shortName}・${days.length}日${Math.max(0, days.length - 1)}夜`;
+      document.getElementById("summaryRegionTag").textContent = `${region.emoji} ${region.name}`;
+      document.getElementById("summaryTransportTag").textContent = state.transport === "car" ? "🚗 冬季自駕（4WD+雪胎）" : "🚄 輕鬆坐車（新幹線/巴士）";
+      document.getElementById("summaryDateTag").textContent = `📅 ${days.length}日${Math.max(0, days.length - 1)}夜 (${days[0]} 起)`;
+      document.getElementById("summaryTitle").textContent = state.tripName || "雪國暖笠笠家族滑雪之旅";
+      document.getElementById("summaryMeta").textContent = `👨‍👩‍👧‍👦 ${state.adults}大 ${state.kids}小 ${state.seniors}長輩 ｜ ✈️ 去程 ${state.outFlightNo || "未填"} (${state.outArrTime}抵) ・ 回程 ${state.inFlightNo || "未填"} (${state.inDepTime}飛)`;
+      document.getElementById("mapFoodCount").textContent = `已嚴選 ${region.foods.length} 間在地人氣店 →`;
+      document.getElementById("mapFestivalHint").textContent = matched.length > 0 ? `🎉 行程撞中 ${matched.length} 個限定盛事！→` : `查看 2027 氣溫穿衣與祭典 →`;
+    }
+
+    function buildDayPlan(dayIdx) {
+      const region = SKI_DB[state.regionId];
+      const days = getTripDays();
+      const iso = days[dayIdx];
+      const total = days.length;
+      const isFirst = dayIdx === 0;
+      const isLast = dayIdx === total - 1;
+
+      const sortedFoods = [...region.foods].sort((a, b) =>
+        state.transport === "car" ? (b.parking ? 1 : 0) - (a.parking ? 1 : 0) : (b.stationNear ? 1 : 0) - (a.stationNear ? 1 : 0)
+      );
+      const baseFoodIdx = state.dayFoodIndex[dayIdx] !== undefined ? state.dayFoodIndex[dayIdx] : (dayIdx % sortedFoods.length);
+      const lunchSpot = sortedFoods[baseFoodIdx % sortedFoods.length];
+      const dinnerSpot = sortedFoods[(baseFoodIdx + 1) % sortedFoods.length];
+      const matchedDayFestivals = region.festivals.filter(f => iso >= f.start && iso <= f.end);
+
+      let entertainment;
+      if (isFirst) {
+        entertainment = {
+          title: `抵埗輕鬆 Check-in・${region.shortName}溫泉暖身與試雪具`,
+          tag: "首日無壓力步調",
+          desc: `去程航班 ${state.outFlightNo || ""} 預計 ${state.outArrTime} 抵埗 ${region.airport}，抵達雪區後先帶小朋友同長輩安頓行李、試穿雪鞋雪服，夜晚浸個暖笠笠溫泉儲電！`,
+          query: region.name
+        };
+      } else if (isLast) {
+        entertainment = {
+          title: `雪景慢活早餐・地道手信最後衝刺`,
+          tag: "回程悠閒日",
+          desc: `回程航班 ${state.inFlightNo || ""} 預計 ${state.inDepTime} 起飛。朝早輕鬆影張全家雪地大合照，去車站或機場買齊當地限定甜品手信返香港！`,
+          query: region.airport
+        };
+      } else {
+        const act = region.activities[(dayIdx - 1) % region.activities.length];
+        const kidSeniorTip = (state.kids > 0 || state.seniors > 0)
+          ? `（已按同行 ${state.kids}小 ${state.seniors}長輩 預留下午茶與室內暖氣休息時間）`
+          : "";
+        entertainment = { title: act.title, tag: act.type, desc: `${act.desc}${kidSeniorTip}`, query: act.query };
+      }
+
+      let transportCard;
+      if (state.transport === "car") {
+        transportCard = isFirst
+          ? { title: `機場／車站取 4WD＋雪胎租車 → 前往 ${region.shortName}`, tip: `出發前檢查雪胎紋路、雪掃與 NOC 保險單；導航輸入餐廳電話或 MapCode 最準！` }
+          : isLast
+          ? { title: `提早還車（預留入滿油與除雪時間）→ 往 ${region.airport}`, tip: `冬季公路遇雪車速較慢，建議提早 3.5 小時出發還車，零趕機壓力。` }
+          : { title: `自駕門對門移動（全日推薦食店均附設停車場 🅿️）`, tip: `橋面及早晚留意透明黑冰，拉大車距慢慢開；泊過夜豎起水撥防結冰。` };
+      } else {
+        transportCard = isFirst
+          ? { title: `${region.airport} 乘搭新幹線／直達 Ski Bus → 酒店`, tip: `建議提前劃好新幹線特大行李位，落車直接坐酒店免費接駁巴！` }
+          : isLast
+          ? { title: `酒店接駁巴 → 車站／機場直達巴往 ${region.airport}`, tip: `冬季大雪可能引致在來線輕微延誤，提早一班車出發最安心。` }
+          : { title: `雪場免費接駁巴 ＋ 步行探索（全程零雪地駕駛壓力）`, tip: `出發前先喺酒店大堂影低接駁巴時刻表，長輩同小朋友都可以坐得舒舒服服！` };
+      }
+
+      return { iso, dayNum: dayIdx + 1, lunchSpot, dinnerSpot, entertainment, matchedDayFestivals, transportCard, totalFoodCount: sortedFoods.length };
+    }
+
+    function renderItinerary() {
+      const days = getTripDays();
+      if (state.selectedDayIdx >= days.length) state.selectedDayIdx = 0;
+
+      const tabsEl = document.getElementById("dayTabsContainer");
+      tabsEl.innerHTML = days.map((iso, i) => {
+        const active = i === state.selectedDayIdx;
+        return `
+          <button data-dayidx="${i}" class="day-tab-btn px-3.5 py-2 rounded-full text-xs font-extrabold border-2 transition cursor-pointer ${
+            active ? "bg-[#9DCBF0] text-white border-[#82BBE9] shadow-sm" : "bg-white text-[#56647D] border-[#DCEAF8] hover:bg-[#F0F7FE]"
+          }">Day ${i + 1} · ${iso.slice(5)}</button>
+        `;
+      }).join("");
+
+      tabsEl.querySelectorAll(".day-tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.selectedDayIdx = Number(btn.dataset.dayidx);
+          saveState();
+          renderItinerary();
+        });
+      });
+
+      const plan = buildDayPlan(state.selectedDayIdx);
+      const region = SKI_DB[state.regionId];
+      const noteVal = state.dayNotes[state.selectedDayIdx] || "";
+
+      document.getElementById("dayContentContainer").innerHTML = `
+        <div class="pumpkin-card p-4 flex flex-wrap items-center justify-between gap-2 bg-gradient-to-r from-[#F1F8FF] via-[#F7F2FF] to-[#FFF6EE]">
+          <div>
+            <div class="text-xs font-extrabold text-[#7B65A8]">DAY ${plan.dayNum}・${region.shortName}</div>
+            <div class="text-xl font-extrabold text-[#364158]">${formatDateHK(plan.iso)}</div>
+          </div>
+          <div class="text-xs font-bold px-3 py-1.5 rounded-full bg-white/90 border border-[#DCEAF8] text-[#4C5C78]">⛄ 預測氣溫：${region.tempRange}</div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="pumpkin-card-peach p-5 flex flex-col justify-between space-y-3">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-[#FFE8D4] text-[#8E5327] text-xs font-extrabold">🍜 飲食推介（本地人愛店）</span>
+                <button id="swapFoodBtn" class="px-2.5 py-1 rounded-full bg-white border border-[#F2CCA9] text-xs font-extrabold text-[#8A542B] hover:bg-[#FFF3E8] cursor-pointer">🔄 換另一間</button>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-[#F5DAC1] space-y-1.5">
+                <div class="text-xs font-extrabold text-[#B56A36]">☀️ 午間／下午推介</div>
+                <div class="font-extrabold text-base text-[#364158]">${plan.lunchSpot.name}</div>
+                <div class="text-xs text-[#64728A]">🍽️ ${plan.lunchSpot.dish}</div>
+                <div class="text-xs text-[#596880] bg-[#FFF8F1] p-2 rounded-xl">${plan.lunchSpot.family}</div>
+                <div class="flex flex-wrap items-center justify-between gap-1 pt-1">
+                  <div class="flex flex-wrap gap-1">
+                    ${plan.lunchSpot.parking ? '<span class="px-2 py-0.5 rounded-full bg-[#E5F4E9] text-[#2F6143] text-xs font-bold">🅿️ 有停車場</span>' : ''}
+                    ${plan.lunchSpot.stationNear ? '<span class="px-2 py-0.5 rounded-full bg-[#E6F2FC] text-[#325B84] text-xs font-bold">🚶 交通方便</span>' : ''}
+                  </div>
+                  <a href="${mapsUrl(plan.lunchSpot.query)}" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-[#4978B0] hover:underline">📍 導航</a>
+                </div>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-[#F5DAC1] space-y-1.5">
+                <div class="text-xs font-extrabold text-[#9A4D6D]">🌙 晚間暖胃推介</div>
+                <div class="font-extrabold text-base text-[#364158]">${plan.dinnerSpot.name}</div>
+                <div class="text-xs text-[#64728A]">🍽️ ${plan.dinnerSpot.dish}</div>
+                <div class="flex flex-wrap items-center justify-between gap-1 pt-1">
+                  <span class="text-xs text-[#8D6C56] font-bold">來源：${plan.dinnerSpot.source}</span>
+                  <a href="${mapsUrl(plan.dinnerSpot.query)}" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-[#4978B0] hover:underline">📍 導航</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pumpkin-card-lav p-5 flex flex-col justify-between space-y-3">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-[#EDE5FA] text-[#5B4188] text-xs font-extrabold">🎿 娛樂推介（滑雪與祭典）</span>
+                <span class="text-xs font-bold text-[#7C66A6]">${plan.entertainment.tag}</span>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-[#E3D8F6] space-y-2">
+                <div class="font-extrabold text-base text-[#364158]">${plan.entertainment.title}</div>
+                <p class="text-xs text-[#5E6D87] leading-relaxed">${plan.entertainment.desc}</p>
+                <a href="${mapsUrl(plan.entertainment.query)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-extrabold text-[#674DA3] hover:underline">📍 喺 Google Maps 睇位置 →</a>
+              </div>
+              ${plan.matchedDayFestivals.length > 0 ? `
+                <div class="p-3.5 rounded-2xl bg-[#FFF4F9] border-2 border-[#F4CCE0] space-y-1.5">
+                  <div class="text-xs font-extrabold text-[#A8446C]">🎆 今日限定特別節目！</div>
+                  ${plan.matchedDayFestivals.map(f => `<div class="text-xs text-[#5A4656]"><strong>${f.name}</strong>（${f.time}）<br/><span class="text-[#7B6275]">${f.note}</span></div>`).join("")}
+                </div>
+              ` : `
+                <div class="p-3 rounded-2xl bg-[#F8F5FE] border border-[#E5DCFA] text-xs text-[#6B5B8E]">✨ 溫馨提示：滑雪後建議喺傍晚 17:00–18:30 安排浸溫泉或飲熱牛奶，避開 19:00 餐廳排隊高峰！</div>
+              `}
+            </div>
+          </div>
+
+          <div class="pumpkin-card p-5 flex flex-col justify-between space-y-3">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-[#E5F4E9] text-[#2F6143] text-xs font-extrabold">${state.transport === "car" ? "🚗 交通推介（自駕）" : "🚄 交通推介（坐車）"}</span>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-white border border-[#D4E7F8] space-y-2">
+                <div class="font-extrabold text-base text-[#364158]">${plan.transportCard.title}</div>
+                <p class="text-xs text-[#5E6D87] leading-relaxed">${plan.transportCard.tip}</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-[#F2FAF4] border border-[#CBE6D3] text-xs text-[#376148] space-y-1">
+                <div class="font-extrabold">🧣 今日穿衣小提醒：</div>
+                <div>${region.clothing[0]}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pumpkin-card p-4 space-y-2">
+          <label class="flex items-center justify-between text-xs font-extrabold text-[#4D5D78]">
+            <span>✏️ Day ${plan.dayNum} 家族手帳小備註（會自動儲存喺手機，亦會印落匯出長圖！）</span>
+            <span id="noteSavedBadge" class="text-[#3C7B56] opacity-0 transition">✅ 已儲存</span>
+          </label>
+          <textarea id="dayNoteInput" rows="2" placeholder="例：小朋友想買滑雪手套、18:30 預約咗餐廳、記得帶暖包俾婆婆…" class="w-full p-3 rounded-2xl bg-[#F8FBFF] border-2 border-[#DCEAF8] text-xs sm:text-sm font-bold text-[#364158] outline-none focus:border-[#9ECBF2]">${noteVal}</textarea>
+        </div>
+      `;
+
+      document.getElementById("swapFoodBtn").addEventListener("click", () => {
+        const cur = state.dayFoodIndex[state.selectedDayIdx] !== undefined ? state.dayFoodIndex[state.selectedDayIdx] : state.selectedDayIdx;
+        state.dayFoodIndex[state.selectedDayIdx] = (cur + 1) % plan.totalFoodCount;
+        saveState();
+        renderItinerary();
+      });
+
+      document.getElementById("dayNoteInput").addEventListener("input", (e) => {
+        state.dayNotes[state.selectedDayIdx] = e.target.value;
+        saveState();
+        const b = document.getElementById("noteSavedBadge");
+        b.style.opacity = "1";
+        setTimeout(() => { if (b) b.style.opacity = "0"; }, 1200);
+      });
+    }
+
+    function renderFoodLibrary() {
+      const region = SKI_DB[state.regionId];
+      document.querySelectorAll(".food-filter-btn").forEach(btn => {
+        const active = btn.dataset.foodfilter === state.foodFilter;
+        btn.style.backgroundColor = active ? "#B69CE6" : "#FFFFFF";
+        btn.style.color = active ? "#FFFFFF" : "#56647D";
+        btn.style.borderColor = active ? "#A488DC" : "#DCEAF8";
+      });
+
+      const list = region.foods.filter(f => state.foodFilter === "parking" ? f.parking : state.foodFilter === "station" ? f.stationNear : true);
+      document.getElementById("foodListGrid").innerHTML = list.map(f => `
+        <div class="pumpkin-card-peach p-4 space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="text-xs font-extrabold text-[#9A5B2C]">${f.area} · ${f.source}</span>
+              <h3 class="text-lg font-extrabold text-[#364158]">${f.name}</h3>
+            </div>
+            <a href="${mapsUrl(f.query)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3 py-1.5 rounded-full bg-[#E6F2FC] text-[#325B84] text-xs font-extrabold hover:opacity-85">📍 導航</a>
+          </div>
+          <div class="text-xs font-bold text-[#5A6780]">🍽️ 必點名物：${f.dish}</div>
+          <div class="text-xs text-[#68758E] bg-[#FFF8F1] p-2.5 rounded-xl">${f.family}</div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            ${f.parking ? '<span class="px-2.5 py-0.5 rounded-full bg-[#E5F4E9] text-[#2F6143] text-xs font-bold">🅿️ 附設停車場</span>' : ''}
+            ${f.stationNear ? '<span class="px-2.5 py-0.5 rounded-full bg-[#E6F2FC] text-[#325B84] text-xs font-bold">🚶 車站／雪場易達</span>' : ''}
+            <span class="px-2.5 py-0.5 rounded-full bg-[#FDE7F0] text-[#914363] text-xs font-bold">👨‍👩‍👧‍👦 親子舒適</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderTransportView() {
+      const region = SKI_DB[state.regionId];
+      const pubBtn = document.getElementById("switchPublicBtn");
+      const carBtn = document.getElementById("switchCarBtn");
+      const isCar = state.transport === "car";
+
+      pubBtn.style.backgroundColor = !isCar ? "#8CC3F0" : "#FFFFFF";
+      pubBtn.style.color = !isCar ? "#FFFFFF" : "#56647D";
+      pubBtn.style.borderColor = !isCar ? "#77B5E8" : "#DCEAF8";
+
+      carBtn.style.backgroundColor = isCar ? "#F2B482" : "#FFFFFF";
+      carBtn.style.color = isCar ? "#FFFFFF" : "#56647D";
+      carBtn.style.borderColor = isCar ? "#E6A36D" : "#F5D6BA";
+
+      const checklistItems = isCar ? [
+        { id: "c1", text: "已預約 4WD 四輪驅動車款 ＋ 冬季雪胎（スタッドレスタイヤ）" },
+        { id: "c2", text: "已加購免責補償（CDW）＋ NOC 營業損失保障全險" },
+        { id: "c3", text: "已帶齊香港車牌正本 ＋ 國際駕駛執照（IDP）＋ 護照" },
+        { id: "c4", text: "預備好餐廳電話／MapCode 及兒童安全座椅（6歲以下日本法定必備）" }
+      ] : [
+        { id: "p1", text: "已預訂新幹線「特大行李位」或機場直達 Ski Bus 座位" },
+        { id: "p2", text: "已準備交通 IC 卡（Apple Wallet Suica / ICOCA / 實體卡）" },
+        { id: "p3", text: "已查詢酒店免費雪場／車站接駁巴士預約及時刻表" },
+        { id: "p4", text: "回程預留大雪天氣緩衝時間（提早前往機場）" }
+      ];
+
+      document.getElementById("transportGuideBody").innerHTML = `
+        <div class="pumpkin-card p-5 space-y-3 ${!isCar ? 'ring-4 ring-[#B9DCFA]' : 'opacity-85'}">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-[#325A82]">🚄 方案 A：輕鬆坐車攻略（${region.shortName}）</h3>
+            ${!isCar ? '<span class="px-2.5 py-0.5 rounded-full bg-[#8CC3F0] text-white text-xs font-extrabold">目前採用</span>' : ''}
+          </div>
+          <ul class="space-y-2 text-xs text-[#55637D] leading-relaxed">${region.transitTips.map(t => `<li class="flex gap-2"><span>✨</span><span>${t}</span></li>`).join("")}</ul>
+        </div>
+
+        <div class="pumpkin-card-peach p-5 space-y-3 ${isCar ? 'ring-4 ring-[#F6C89F]' : 'opacity-85'}">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-extrabold text-[#8A542B]">🚗 方案 B：冬季自駕租車攻略（${region.shortName}）</h3>
+            ${isCar ? '<span class="px-2.5 py-0.5 rounded-full bg-[#EFA86F] text-white text-xs font-extrabold">目前採用</span>' : ''}
+          </div>
+          <ul class="space-y-2 text-xs text-[#5E5248] leading-relaxed">${region.carTips.map(t => `<li class="flex gap-2"><span>❄️</span><span>${t}</span></li>`).join("")}</ul>
+          <div class="text-xs font-bold text-[#8A542B] bg-[#FFF5EB] p-2.5 rounded-xl">💡 當地常用比價／租車網：たびらい（Tabirai 日文版）、Toyota Rent a Car、Nippon Rent-a-Car、Honda Rent-a-Car</div>
+        </div>
+
+        <div class="pumpkin-card-lav p-5 md:col-span-2 space-y-3">
+          <div class="font-extrabold text-base text-[#4D3B76]">✅ 出發前交通檢查清單（點掣打勾，自動儲存）</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${checklistItems.map(item => {
+              const checked = !!state.checklist[item.id];
+              return `
+                <label class="flex items-start gap-2.5 p-3 rounded-2xl bg-white border-2 ${checked ? 'border-[#B69CE6] bg-[#FAF7FF]' : 'border-[#E5DCFA]'} cursor-pointer">
+                  <input type="checkbox" data-chk="${item.id}" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-[#9D82DA]" />
+                  <span class="text-xs font-bold ${checked ? 'line-through text-[#8C84A3]' : 'text-[#445069]'}">${item.text}</span>
+                </label>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll("[data-chk]").forEach(cb => {
+        cb.addEventListener("change", () => { state.checklist[cb.dataset.chk] = cb.checked; saveState(); renderTransportView(); });
+      });
+    }
+
+    function renderWeatherFestivalView() {
+      const region = SKI_DB[state.regionId];
+      const days = getTripDays();
+      const startIso = days[0];
+      const endIso = days[days.length - 1];
+
+      document.getElementById("weatherCardBox").innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-[#E6F2FC] text-[#325A82] text-xs font-extrabold">${region.emoji} ${region.name}</span>
+            <h3 class="text-xl font-extrabold text-[#364158] mt-1">平均氣溫：${region.tempRange}</h3>
+          </div>
+          <span class="text-xs font-bold text-[#66748E]">出發區間：${startIso} ～ ${endIso}</span>
+        </div>
+        <p class="text-xs sm:text-sm text-[#586782]">${region.snowFeature}</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+          ${region.clothing.map(c => `<div class="p-3 rounded-2xl bg-[#F4F9FE] border border-[#D4E6F8] text-xs font-bold text-[#44546E]">🧥 ${c}</div>`).join("")}
+        </div>
+      `;
+
+      document.getElementById("festivalListBox").innerHTML = region.festivals.map(f => {
+        const hit = !(f.end < startIso || f.start > endIso);
+        return `
+          <div class="${hit ? 'pumpkin-card-peach ring-4 ring-[#F6C89F]' : 'pumpkin-card-lav'} p-4 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-extrabold text-sm text-[#364158]">${f.name}</span>
+              ${hit ? '<span class="shrink-0 px-2.5 py-0.5 rounded-full bg-[#F49EB8] text-white text-xs font-extrabold">🎉 你嘅行程撞中！</span>' : '<span class="shrink-0 px-2.5 py-0.5 rounded-full bg-[#EDE5FA] text-[#665094] text-xs font-bold">季節參考</span>'}
+            </div>
+            <div class="text-xs font-extrabold text-[#6A5796]">📅 ${f.start} ～ ${f.end} ｜ 🕒 ${f.time}</div>
+            <p class="text-xs text-[#5E6C85] leading-relaxed">${f.note}</p>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+      let line = "", curY = y;
+      for (let i = 0; i < text.length; i++) {
+        const testLine = line + text[i];
+        if (ctx.measureText(testLine).width > maxWidth && i > 0) {
+          ctx.fillText(line, x, curY);
+          line = text[i];
+          curY += lineHeight;
+        } else line = testLine;
+      }
+      if (line) { ctx.fillText(line, x, curY); curY += lineHeight; }
+      return curY;
+    }
+
+    function drawRoundedRect(ctx, x, y, w, h, r, fill, stroke) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 3; ctx.stroke(); }
+    }
+
+    function renderExportCanvas() {
+      const region = SKI_DB[state.regionId];
+      const days = getTripDays();
+      const canvas = document.getElementById("exportCanvas");
+      const W = 900, cardH = 235, H = 310 + days.length * cardH + 90;
+      canvas.width = W; canvas.height = H;
+      const ctx = canvas.getContext("2d");
+
+      ctx.fillStyle = "#F7FBFF";
+      ctx.fillRect(0, 0, W, H);
+
+      [
+        [70, 60, 32, "rgba(203,228,249,0.55)"], [120, 95, 14, "rgba(255,224,194,0.65)"],
+        [820, 75, 36, "rgba(223,210,245,0.58)"], [765, 118, 16, "rgba(249,213,229,0.62)"],
+        [75, H - 70, 28, "rgba(223,210,245,0.5)"], [830, H - 80, 30, "rgba(255,224,194,0.58)"]
+      ].forEach(([x, y, r, color]) => {
+        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill();
+      });
+
+      drawRoundedRect(ctx, 40, 36, W - 80, 220, 30, "#FFFFFF", "#D4E6F8");
+      ctx.font = 'bold 20px "Zen Maru Gothic", "PingFang HK", sans-serif';
+      ctx.fillStyle = "#7963A8";
+      ctx.fillText("❄️ 雪國晴空・2027 日本親子滑雪專屬手帳", 74, 84);
+
+      ctx.font = 'bold 34px "Zen Maru Gothic", "PingFang HK", sans-serif';
+      ctx.fillStyle = "#364158";
+      ctx.fillText(state.tripName || "雪國暖笠笠家族滑雪之旅", 74, 134);
+
+      ctx.font = 'bold 19px "Zen Maru Gothic", "PingFang HK", sans-serif';
+      ctx.fillStyle = "#53637E";
+      ctx.fillText(`${region.emoji} ${region.name} ｜ 📅 ${state.startDate} ～ ${state.endDate}（${days.length}日）`, 74, 174);
+      ctx.fillText(`👨‍👩‍👧‍👦 ${state.adults}大 ${state.kids}小 ${state.seniors}長輩 ｜ ${state.transport === "car" ? "🚗 自駕 4WD+雪胎" : "🚄 輕鬆坐車（新幹線/巴）"}`, 74, 206);
+      ctx.fillText(`✈️ 去程 ${state.outFlightNo || "-"} (${state.outArrTime}抵) ・ 回程 ${state.inFlightNo || "-"} (${state.inDepTime}飛)`, 74, 236);
+
+      days.forEach((iso, idx) => {
+        const plan = buildDayPlan(idx);
+        const top = 284 + idx * cardH;
+        drawRoundedRect(ctx, 40, top, W - 80, cardH - 22, 26, "#FFFFFF", idx % 2 === 0 ? "#D4E6F8" : "#E1D5F4");
+        drawRoundedRect(ctx, 64, top + 18, 225, 34, 17, idx % 2 === 0 ? "#E4F2FD" : "#EFE7FA", null);
+        ctx.font = 'bold 18px "Zen Maru Gothic", "PingFang HK", sans-serif';
+        ctx.fillStyle = idx % 2 === 0 ? "#325A82" : "#5D428C";
+        ctx.fillText(`Day ${plan.dayNum} · ${formatDateHK(iso)}`, 80, top + 41);
+
+        ctx.fillStyle = "#8C5229";
+        ctx.fillText(`🍜 飲食：${plan.lunchSpot.name}（${plan.lunchSpot.dish}）｜晚：${plan.dinnerSpot.name}`, 68, top + 84);
+
+        ctx.fillStyle = "#5A4187";
+        const festLabel = plan.matchedDayFestivals.length > 0 ? ` ＋ 🎆 ${plan.matchedDayFestivals[0].name}` : "";
+        wrapText(ctx, `🎿 娛樂：${plan.entertainment.title}${festLabel}`, 68, top + 118, W - 140, 26);
+
+        ctx.fillStyle = "#316346";
+        wrapText(ctx, `🚦 交通：${plan.transportCard.title}`, 68, top + 154, W - 140, 25);
+
+        const note = state.dayNotes[idx] ? `✏️ 備註：${state.dayNotes[idx]}` : `⛄ 氣溫參考：${region.tempRange}`;
+        ctx.font = 'bold 16px "Zen Maru Gothic", "PingFang HK", sans-serif';
+        ctx.fillStyle = "#76839B";
+        wrapText(ctx, note, 68, top + 188, W - 140, 22);
+      });
+
+      ctx.font = 'bold 17px "Zen Maru Gothic", "PingFang HK", sans-serif';
+      ctx.fillStyle = "#7B88A3";
+      ctx.fillText("🎀 祝一家大細雪國之旅暖笠笠、開開心心、平平安安！", 215, H - 36);
+    }
+
+    let audioCtx = null, musicLoop = null;
+    const fabIcon = document.getElementById("fabDiscIcon");
+    const bgmStatus = document.getElementById("bgmStatusText");
+    const volumeSlider = document.getElementById("bgmVolume");
+
+    function stopAllBgm() {
+      if (musicLoop) { clearInterval(musicLoop); musicLoop = null; }
+      const localPlayer = document.getElementById("localAudioPlayer");
+      if (!localPlayer.paused) localPlayer.pause();
+      fabIcon.classList.remove("vinyl-spinning");
+      bgmStatus.textContent = "目前狀態：已暫停・按曲目開始播放";
+    }
+
+    function playSoftTone(freq, dur, delay = 0, wave = "sine") {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const vol = Number(volumeSlider.value) || 0.06;
+      const now = audioCtx.currentTime + delay;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = wave;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.09);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(now); osc.stop(now + dur + 0.05);
+    }
+
+    function startMusicBox(seq, tempoMs, label) {
+      stopAllBgm();
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      let idx = 0;
+      fabIcon.classList.add("vinyl-spinning");
+      bgmStatus.textContent = `播放中：${label}`;
+      const step = () => {
+        const [melody, bass] = seq[idx % seq.length];
+        playSoftTone(melody, 1.4, 0, "sine");
+        if (bass) playSoftTone(bass, 1.9, 0.06, "triangle");
+        idx++;
+      };
+      step();
+      musicLoop = setInterval(step, tempoMs);
+    }
+
+    loadState();
+
+    document.querySelectorAll(".pstep-dot").forEach(btn => btn.addEventListener("click", () => { state.step = Number(btn.dataset.pstep); renderPassportUI(); }));
+    document.querySelectorAll(".transport-choice").forEach(btn => btn.addEventListener("click", () => { state.transport = btn.dataset.transport; saveState(); renderPassportUI(); }));
+    document.querySelectorAll(".counter-btn").forEach(btn => btn.addEventListener("click", () => {
+      const key = btn.dataset.counter, delta = Number(btn.dataset.delta);
+      state[key] = Math.max(key === "adults" ? 1 : 0, Math.min(12, state[key] + delta));
+      saveState(); renderPassportUI();
+    }));
+
+    document.getElementById("startDateInput").addEventListener("change", (e) => {
+      state.startDate = e.target.value;
+      if (state.endDate < state.startDate) state.endDate = state.startDate;
+      saveState(); renderPassportUI();
+    });
+    document.getElementById("endDateInput").addEventListener("change", (e) => { state.endDate = e.target.value; saveState(); updateDateMatchBanner(); });
+
+    ["outFlightNo","outDepTime","outArrTime","inFlightNo","inDepTime","inArrTime","tripNameInput","paceSelect"].forEach(id => {
+      document.getElementById(id).addEventListener("input", (e) => {
+        state[id === "tripNameInput" ? "tripName" : id === "paceSelect" ? "pace" : id] = e.target.value;
+        saveState();
+      });
+    });
+
+    document.getElementById("toStep2Btn").addEventListener("click", () => { state.step = 2; renderPassportUI(); });
+    document.getElementById("backStep1Btn").addEventListener("click", () => { state.step = 1; renderPassportUI(); });
+    document.getElementById("toStep3Btn").addEventListener("click", () => { state.step = 3; renderPassportUI(); });
+    document.getElementById("backStep2Btn").addEventListener("click", () => { state.step = 2; renderPassportUI(); });
+    document.getElementById("generateTripBtn").addEventListener("click", () => { state.configured = true; state.selectedDayIdx = 0; saveState(); showView("mapHomeView"); });
+
+    document.getElementById("brandHomeBtn").addEventListener("click", () => showView(state.configured ? "mapHomeView" : "passportView"));
+    document.getElementById("navBackMapBtn").addEventListener("click", () => showView("mapHomeView"));
+    document.getElementById("editPassportBtn").addEventListener("click", () => { state.step = 1; renderPassportUI(); showView("passportView"); });
+    document.querySelectorAll("[data-goto]").forEach(btn => btn.addEventListener("click", () => showView(btn.dataset.goto)));
+    document.querySelectorAll(".food-filter-btn").forEach(btn => btn.addEventListener("click", () => { state.foodFilter = btn.dataset.foodfilter; renderFoodLibrary(); }));
+
+    document.getElementById("switchPublicBtn").addEventListener("click", () => { state.transport = "public"; saveState(); renderTransportView(); });
+    document.getElementById("switchCarBtn").addEventListener("click", () => { state.transport = "car"; saveState(); renderTransportView(); });
+
+    document.getElementById("elderToggleBtn").addEventListener("click", () => {
+      state.elderMode = !state.elderMode;
+      document.getElementById("appShell").classList.toggle("elder-mode", state.elderMode);
+      document.getElementById("elderToggleBtn").textContent = state.elderMode ? "A- 標準字體" : "A+ 護眼大字";
+      saveState();
+    });
+
+    function openExportModal() { document.getElementById("exportModal").classList.remove("hidden"); renderExportCanvas(); }
+    document.getElementById("openExportBtn").addEventListener("click", openExportModal);
+    document.getElementById("quickExportFromMapBtn").addEventListener("click", openExportModal);
+    document.getElementById("mapExportCardBtn").addEventListener("click", openExportModal);
+    document.getElementById("closeExportModalBtn").addEventListener("click", () => document.getElementById("exportModal").classList.add("hidden"));
+    document.getElementById("downloadPngBtn").addEventListener("click", () => {
+      const link = document.createElement("a");
+      link.download = `${state.tripName || "日本滑雪手帳"}_${state.startDate}.png`;
+      link.href = document.getElementById("exportCanvas").toDataURL("image/png");
+      link.click();
+    });
+    document.getElementById("printPdfBtn").addEventListener("click", () => {
+      document.getElementById("exportModal").classList.add("hidden");
+      showView("itineraryView");
+      setTimeout(() => window.print(), 250);
+    });
+
+    document.getElementById("toggleBgmFab").addEventListener("click", () => document.getElementById("bgmPanel").classList.toggle("hidden"));
+    document.getElementById("closeBgmPanelBtn").addEventListener("click", () => document.getElementById("bgmPanel").classList.add("hidden"));
+    document.getElementById("playTrackMononoke").addEventListener("click", () => startMusicBox(
+      [[293.66,146.83],[329.63,null],[440,220],[392,null],[329.63,164.81],[293.66,null],[220,146.83],[261.63,null]],
+      860, "森林空靈八音盒（幽靈公主氛圍）"
+    ));
+    document.getElementById("playTrackSakamoto").addEventListener("click", () => startMusicBox(
+      [[392,196],[440,null],[523.25,261.63],[493.88,null],[440,220],[392,null],[329.63,196],[392,null]],
+      780, "夜色水舞鋼琴（金沙噴泉氛圍）"
+    ));
+    document.getElementById("stopAudioBtn").addEventListener("click", stopAllBgm);
+    document.getElementById("localAudioInput").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      stopAllBgm();
+      const player = document.getElementById("localAudioPlayer");
+      player.src = URL.createObjectURL(file);
+      player.loop = true;
+      player.classList.remove("hidden");
+      player.play().catch(() => {});
+      fabIcon.classList.add("vinyl-spinning");
+      bgmStatus.textContent = `播放本機音樂：${file.name}`;
+    });
+
+    if (state.elderMode) {
+      document.getElementById("appShell").classList.add("elder-mode");
+      document.getElementById("elderToggleBtn").textContent = "A- 標準字體";
+    }
+    renderPassportUI();
+    showView(state.configured ? "mapHomeView" : "passportView");
+  </script>
+</body>
+</html>
